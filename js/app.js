@@ -125,7 +125,7 @@
 
   function chipGroup(sel, key, items, allLabel) {
     const box = $(sel); if (!box) return;
-    const all = `<button class="chip" role="button" data-key="${key}" data-val="" aria-pressed="true">${esc(allLabel)}</button>`;
+    const all = `<button class="chip" data-key="${key}" data-val="" aria-pressed="true">${esc(allLabel)}</button>`;
     box.innerHTML = all + items.map((it) => `
       <button class="chip" data-key="${key}" data-val="${esc(it.val)}" aria-pressed="false"${it.title ? ` title="${esc(it.title)}"` : ""}>
         ${it.dot ? `<span class="chip__dot" style="background:${it.dot}"></span>` : ""}${esc(it.label)}
@@ -198,6 +198,43 @@
 
   /* ---------------- MODAL ---------------- */
   let lastFocused = null;
+  let trapHandler = null;
+
+  // Split a description into paragraphs. Data uses \n\n between paragraphs;
+  // also break on sentence + double-space. Avoids regex lookbehind so the
+  // whole script keeps parsing on older Safari/iOS engines.
+  function toParagraphs(text) {
+    const t = String(text || "").replace(/([.!?])\s{2,}/g, "$1\n\n").split(/\n\n+/)
+      .map((p) => p.trim()).filter(Boolean);
+    return t.length ? t : [String(text || "")];
+  }
+
+  function focusables(root) {
+    return Array.from(root.querySelectorAll(
+      'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])'
+    )).filter((el) => el.offsetParent !== null);
+  }
+  function setPageInert(on) {
+    document.querySelectorAll("header.nav, main, footer.footer").forEach((el) => {
+      if (on) { el.setAttribute("inert", ""); el.setAttribute("aria-hidden", "true"); }
+      else { el.removeAttribute("inert"); el.removeAttribute("aria-hidden"); }
+    });
+  }
+  function installTrap(panel) {
+    trapHandler = (e) => {
+      if (e.key !== "Tab") return;
+      const list = focusables(panel);
+      if (!list.length) return;
+      const first = list[0], last = list[list.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener("keydown", trapHandler, true);
+  }
+  function removeTrap() {
+    if (trapHandler) { document.removeEventListener("keydown", trapHandler, true); trapHandler = null; }
+  }
+
   function openModal(id) {
     const s = species.find((x) => x.id === id); if (!s) return;
     const st = STATUS[s.conservationCode] || STATUS.NE;
@@ -215,7 +252,7 @@
         </div>
       </div>
       <div class="md-feature">${esc(s.distinctiveFeature)}</div>
-      <div class="md-body">${(s.description || "").split(/\n\n+|(?<=\.)\s{2,}/).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join("") || `<p>${esc(s.description)}</p>`}</div>
+      <div class="md-body">${toParagraphs(s.description).map((p) => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="md-stats">
         ${stat("Max length", fmtLen(s.maxLength_m))}
         ${stat("Typical length", fmtLen(s.typicalLength_m))}
@@ -236,13 +273,18 @@
     const modal = $("#modal");
     modal.hidden = false;
     document.body.style.overflow = "hidden";
+    setPageInert(true);
+    installTrap(modal.querySelector(".modal__panel"));
     $("#modal .modal__close").focus();
     modal.querySelector(".modal__scroll").scrollTop = 0;
   }
   function closeModal() {
+    if ($("#modal").hidden) return;
+    removeTrap();
+    setPageInert(false);
     $("#modal").hidden = true;
     document.body.style.overflow = "";
-    if (lastFocused) lastFocused.focus();
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
   }
 
   /* ---------------- SUPPORTING SECTIONS ---------------- */
@@ -319,11 +361,13 @@
 
     // Nav mobile
     const nav = $(".nav"), toggle = $("#nav-toggle");
-    toggle.addEventListener("click", () => {
-      const open = nav.classList.toggle("open");
+    const setNav = (open) => {
+      nav.classList.toggle("open", open);
       toggle.setAttribute("aria-expanded", String(open));
-    });
-    $$(".nav__links a").forEach((a) => a.addEventListener("click", () => nav.classList.remove("open")));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    };
+    toggle.addEventListener("click", () => setNav(!nav.classList.contains("open")));
+    $$(".nav__links a").forEach((a) => a.addEventListener("click", () => setNav(false)));
     $("#to-top").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   }
 
@@ -376,19 +420,19 @@
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fillStyle = `rgba(180,230,255,${a})`; ctx.fill();
       }
-      raf = requestAnimationFrame(tick);
+      if (running) raf = requestAnimationFrame(tick);
     }
+    let running = true;
     resize(); tick();
     let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(resize, 200); });
     document.addEventListener("visibilitychange", () => {
-      if (document.hidden) cancelAnimationFrame(raf); else tick();
+      if (document.hidden) { running = false; cancelAnimationFrame(raf); }
+      else if (!running) { running = true; tick(); }
     });
   }
 
-  /* ---------------- NAV SHADOW ON SCROLL ---------------- */
-  function initNavScroll() {
-    const eyebrow = $("#hero-eyebrow");
-    // subtle parallax on hero shark
+  /* ---------------- HERO PARALLAX ---------------- */
+  function initHeroParallax() {
     const shark = $(".hero__shark");
     if (shark && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
       addEventListener("scroll", () => {
@@ -412,7 +456,7 @@
     wireEvents();
     initReveal();
     initSnow();
-    initNavScroll();
+    initHeroParallax();
   }
 
   function safeInit() {

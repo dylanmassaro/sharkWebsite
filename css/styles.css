@@ -24,7 +24,7 @@
   --foam:       #eef8ff;
   --text:       #cfe4f0;
   --muted:      #7fa2b8;
-  --faint:      #4d6d82;
+  --faint:      #7e98ac;
   --line:       #ffffff14;
   --line-strong:#ffffff24;
 
@@ -44,6 +44,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--abyss); }
 @media (prefers-reduced-motion: reduce) {
@@ -117,6 +118,7 @@ main, .nav, .footer { position: relative; z-index: 2; }
   color: var(--foam); text-decoration: none; letter-spacing: .01em;
 }
 .nav__logo { width: 40px; height: 26px; fill: var(--glow); filter: drop-shadow(0 0 8px var(--glow-soft)); }
+.nav__logo .gill { fill: none; }
 .nav__links { display: flex; gap: clamp(8px, 1.6vw, 26px); }
 .nav__links a {
   color: var(--text); text-decoration: none; font-size: .95rem; font-weight: 500;
@@ -252,7 +254,7 @@ main, .nav, .footer { position: relative; z-index: 2; }
 .factstrip li::before { content: "✦"; position: absolute; left: 20px; top: 18px; color: var(--lure); font-size: 1.1rem; }
 
 /* ============ ORDERS ============ */
-.orders__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 20px; }
+.orders__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr)); gap: 20px; }
 .order-card {
   position: relative; overflow: hidden; border-radius: var(--radius-lg);
   background: linear-gradient(180deg, #0b2436, #071726);
@@ -290,6 +292,7 @@ main, .nav, .footer { position: relative; z-index: 2; }
 .search input { flex: 1; background: none; border: 0; color: var(--foam); font-size: 1.05rem; font-family: var(--font-body); }
 .search input::placeholder { color: var(--faint); }
 .search input:focus { outline: none; }
+.search:focus-within { border-color: var(--glow); box-shadow: 0 0 0 3px var(--glow-soft); }
 
 .explorer__filters { display: grid; gap: 10px; }
 .filter-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -345,7 +348,7 @@ main, .nav, .footer { position: relative; z-index: 2; }
 .anatomy-card p { color: var(--text); font-size: .95rem; }
 
 /* ============ MYTHS ============ */
-.myths__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.myths__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 18px; }
 .myth-card { border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden; background: #071824; }
 .myth-card__myth { padding: 20px 22px; background: linear-gradient(120deg, #3a1420, #2a1018); color: var(--foam); position: relative; }
 .myth-card__myth::before { content: "MYTH"; display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .18em; color: var(--coral); margin-bottom: 8px; }
@@ -374,7 +377,7 @@ main, .nav, .footer { position: relative; z-index: 2; }
 .help li::before { content: "🐟"; position: absolute; left: 12px; top: 12px; }
 
 /* ============ GLOSSARY ============ */
-.glossary__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 4px 34px; }
+.glossary__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 4px 34px; }
 .glossary__item { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .glossary__item dt { font-family: var(--font-display); color: var(--glow); font-size: 1.12rem; margin-bottom: 4px; }
 .glossary__item dd { color: var(--muted); font-size: .95rem; }
@@ -426,8 +429,8 @@ main, .nav, .footer { position: relative; z-index: 2; }
 
 /* ============ RESPONSIVE ============ */
 @media (max-width: 860px) {
-  .nav__links { position: fixed; inset: 60px 0 auto; flex-direction: column; gap: 0; background: #041019f7; backdrop-filter: blur(16px); padding: 10px 0; border-bottom: 1px solid var(--line); transform: translateY(-140%); transition: transform .35s var(--ease); }
-  .nav.open .nav__links { transform: none; }
+  .nav__links { position: fixed; inset: 60px 0 auto; flex-direction: column; gap: 0; background: #041019f7; backdrop-filter: blur(16px); padding: 10px 0; border-bottom: 1px solid var(--line); transform: translateY(-140%); visibility: hidden; transition: transform .35s var(--ease), visibility .35s var(--ease); }
+  .nav.open .nav__links { transform: none; visibility: visible; }
   .nav__links a { padding: 14px 30px; border-bottom: 1px solid var(--line); }
   .nav__toggle { display: flex; }
   .spotlight__body { grid-template-columns: 1fr; }
