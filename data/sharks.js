@@ -1,0 +1,2181 @@
+/* ============================================================
+   SHARKPEDIA DATA — for Ryann
+   56 species across all 8 orders + section copy.
+   Generated and fact-checked (sizes, IUCN status, biology)
+   by a multi-agent research + verification pass.
+   ============================================================ */
+window.SHARK_DATA = {
+  "welcome": {
+    "headline": "Sharks Were Here First",
+    "dedication": "Ryann, this whole ocean is yours — a field guide charted fin to tail for the girl who loves sharks more than anyone we know.",
+    "subtext": "Glide through all eight orders and meet more than fifty species, from the great white's grin to the glowing dwarf lanternshark.",
+    "ctaLabel": "Begin the dive"
+  },
+  "spotlight": {
+    "title": "Featured Spotlight: Hammerhead Sharks — The Ocean's Living Hammers",
+    "intro": "Hey Ryann — you picked one of the coolest animals in the entire ocean. Hammerheads look like nothing else alive. Imagine a shark that decided a normal head was too boring and grew a wide, flat, T-shaped one instead, with an eye way out on each wingtip and a nose stretched into a living metal detector. That strange \"hammer\" isn't a mistake or an accident — it's a super-tool millions of years in the making, packed with senses so sharp a hammerhead can find a stingray hiding completely buried under the sand, with only its heartbeat giving it away.\n\nAnd here's the wonderful part: hammerheads aren't just one shark. They're a whole family of shape-shifters, from the towering Great Hammerhead as long as a small car down to the little Bonnethead that's barely bigger than your arm and likes to snack on seagrass. Some of them gather by the hundreds in slow, shimmering schools around underwater mountains, swirling together in the blue like a living galaxy. Once you know what to look for — the head, the eyes, the sixth sense, the crowds — you'll never see a hammerhead the same way again. Let's dive in.",
+    "sections": [
+      {
+        "heading": "The Cephalofoil: Why the Hammer?",
+        "body": "That famous hammer even has a fancy science name — the cephalofoil, from Greek words meaning 'head-wing.' For a long time nobody was sure why hammerheads grew it, and scientists still love to argue about it, because the truth is the cephalofoil does several amazing jobs at once. It spreads the shark's sensors out over a much wider area (more on that below), gives it a super-wide field of view, and works like an airplane wing or a boat's rudder — the flat head helps the shark bank, tilt, and make sharp, quick turns to chase fast, dodging prey. The biggest species, the Great Hammerhead, even uses its head as a weapon: it slams a stingray down against the seafloor and pins it there like a pancake so it can take a bite. So the hammer isn't one invention — it's a Swiss-army-knife head that helps a hammerhead see, sense, steer, and strike, all with the same strange shape."
+      },
+      {
+        "heading": "360-Degree Vision",
+        "body": "Because a hammerhead's eyes sit way out on the tips of its head instead of on the front of a normal snout, it can see almost everywhere at once. Scientists have actually tested this by watching how hammerheads respond to lights, and they found something incredible: the wide-set eyes give the shark excellent depth perception (great for judging exactly how far away dinner is), and just by swinging its head a little from side to side as it swims, a hammerhead can sweep its gaze all the way around — a full 360 degrees up-and-down — so it can watch the water above and below it at the same time. Almost nothing can sneak up on a shark that can basically see behind its own back. The trade-off is a small blind spot right in front of the tip of the hammer, which is one reason the head is always gently swaying: it's the hammerhead filling in the picture."
+      },
+      {
+        "heading": "Electroreception: Feeling a Heartbeat in the Sand",
+        "body": "Here's the part that feels like a superpower. All sharks can sense electricity, but hammerheads are champions at it. Scattered across that wide head are hundreds of tiny jelly-filled pores called the ampullae of Lorenzini (say it: am-POO-lay of lor-en-ZEE-nee). Every living creature's muscles and heart give off faint electric signals in the water, and these little sensors can pick them up — even signals as weak as a billionth of a volt. Because the hammerhead's head is so wide, its sensors are spread out over a huge area, like holding a giant metal detector instead of a tiny one. When a hammerhead cruises just above a sandy bottom, it swings its head slowly back and forth, sweeping for the buried heartbeat of a stingray or flatfish hiding under the sand where no eye could ever spot it. When it feels that electric spark, it stops, digs in, and grabs a meal it never even saw. That's the real reason the hammer got so wide."
+      },
+      {
+        "heading": "Swimming in Schools",
+        "body": "Most sharks are loners, so one of the most magical hammerhead sights on Earth is a giant school of Scalloped Hammerheads. By day, hundreds of them gather around underwater mountains called seamounts — in places like the Galápagos, Cocos Island, and the Gulf of California — turning slowly together in the sunlit blue like a spinning silver cloud. Scientists think these daytime gatherings are a bit like a meeting place: a spot to rest, to find a mate, and to line up for the night ahead, possibly using Earth's magnetic field like invisible highways to navigate. Then, when darkness comes, the school breaks apart and the sharks head out alone into the deep to hunt, only to return and gather again the next morning. No other shark puts on quite this show."
+      },
+      {
+        "heading": "Are They Dangerous to Humans? (The Honest Answer)",
+        "body": "Here's the truth, straight up: hammerheads look fierce, but they very rarely bother people. Of the ten kinds of hammerhead, only the three big species — the Great, Scalloped, and Smooth hammerheads — are large enough to be considered potentially risky, and even they are usually shy and curious rather than aggressive. Divers who meet them in the wild often say the sharks keep their distance or slowly swim away. Bites on humans are extremely rare, and deaths are so rare that experts can barely point to a single confirmed one. The honest, important flip side is this: humans are far, far more dangerous to hammerheads than they are to us. Millions are caught every year, especially for their fins, and several species — including the mighty Great Hammerhead and the schooling Scalloped Hammerhead — are now Endangered or Critically Endangered. So the real story isn't a scary shark; it's a spectacular, gentle-natured animal that needs our help to survive. Rooting for hammerheads, like you do, is exactly what they need."
+      }
+    ],
+    "species": [
+      {
+        "commonName": "Great Hammerhead",
+        "scientificName": "Sphyrna mokarran",
+        "note": "The giant of the family, reaching around 20 feet (6 m). A stingray specialist that pins prey against the seafloor with its huge head — and sadly now Critically Endangered."
+      },
+      {
+        "commonName": "Scalloped Hammerhead",
+        "scientificName": "Sphyrna lewini",
+        "note": "The famous schooler that gathers by the hundreds around seamounts. Named for the scalloped notches along the front edge of its head. Also Critically Endangered."
+      },
+      {
+        "commonName": "Smooth Hammerhead",
+        "scientificName": "Sphyrna zygaena",
+        "note": "The second-largest hammerhead, with a smoothly curved head that has no notch in the middle. It ranges farther into cool, temperate seas than its cousins."
+      },
+      {
+        "commonName": "Smalleye Hammerhead (Golden Hammerhead)",
+        "scientificName": "Sphyrna tudes",
+        "note": "A small hammerhead off northern South America that turns golden-orange as it grows, colored by pigments from the shrimp and catfish it eats."
+      },
+      {
+        "commonName": "Scoophead",
+        "scientificName": "Sphyrna media",
+        "note": "A small, little-studied hammerhead of warm coastal waters along both the Pacific and Atlantic coasts of the Americas."
+      },
+      {
+        "commonName": "Bonnethead",
+        "scientificName": "Sphyrna tiburo",
+        "note": "The smallest hammerhead (only 3–4 feet), with a rounded, shovel-shaped head. Famous as the only shark known to eat and actually digest plants — seagrass!"
+      },
+      {
+        "commonName": "Scalloped Bonnethead (Mallethead)",
+        "scientificName": "Sphyrna corona",
+        "note": "A tiny eastern Pacific species with a rounded, mallet-like head, also nicknamed the crown shark. One of the least-known hammerheads of all."
+      },
+      {
+        "commonName": "Carolina Hammerhead",
+        "scientificName": "Sphyrna gilberti",
+        "note": "A 'cryptic twin' that looks almost identical to the Scalloped Hammerhead — it was only confirmed as its own species in 2013 by counting differences in its vertebrae."
+      },
+      {
+        "commonName": "Shovelbill Shark",
+        "scientificName": "Sphyrna alleni",
+        "note": "A brand-new discovery, described in 2024 from the Caribbean, after scientists realized it had been hiding within the bonnethead group all along."
+      },
+      {
+        "commonName": "Winghead Shark",
+        "scientificName": "Eusphyra blochii",
+        "note": "The one hammerhead outside the genus Sphyrna, and the record-holder for the most extreme head — its cephalofoil can span nearly half its entire body length. Found in the Indo-Pacific."
+      }
+    ],
+    "funFacts": [
+      "The Bonnethead is the world's only known omnivorous shark — it munches seagrass along with crabs and shrimp, and can genuinely digest the plants.",
+      "Bonnetheads have had 'virgin births' (called parthenogenesis) in aquariums, where a female produced a pup with no father at all — the first time this was ever documented in any shark.",
+      "Great Hammerheads shrug off stingray stings that would send most animals running — one was found with dozens of stingray barbs stuck in its mouth and head, completely unbothered.",
+      "A hammerhead's ampullae of Lorenzini are so sensitive they can detect an electric field of about one-billionth of a volt — sensitive enough to feel a fish's heartbeat buried under the sand.",
+      "Great Hammerheads often swim tilted onto their side, using their tall dorsal fin like a sail — a clever trick that saves energy on long journeys."
+    ]
+  },
+  "orders": [
+    {
+      "id": "hexanchiformes",
+      "name": "Hexanchiformes",
+      "commonName": "Cow sharks and frilled sharks",
+      "meaning": "\"Six gills\" — from the Greek hex (six), because most sharks have five gill slits but these have six or seven.",
+      "summary": "These are some of the oldest, most old-fashioned sharks alive, and their bodies look a lot like the sharks that swam alongside the dinosaurs. While almost every other shark has five gill slits, cow sharks and frilled sharks have six or seven. Many live way down in the dark, cold ocean and have just a single fin on their back.",
+      "keyTraits": [
+        "Six or seven gill slits instead of the usual five",
+        "Only one dorsal fin, set far back on the body",
+        "An ancient, 'primitive' body plan little changed for millions of years",
+        "Mostly deep-water hunters that rarely come near the surface"
+      ],
+      "exampleSpecies": [
+        "Bluntnose sixgill shark (Hexanchus griseus)",
+        "Broadnose sevengill shark (Notorynchus cepedianus)",
+        "Frilled shark (Chlamydoselachus anguineus)",
+        "Sharpnose sevengill shark (Heptranchias perlo)"
+      ],
+      "speciesCount": "~7 species",
+      "emoji": "🐄"
+    },
+    {
+      "id": "squaliformes",
+      "name": "Squaliformes",
+      "commonName": "Dogfish sharks",
+      "meaning": "From the Latin squalus, an old word simply meaning \"shark\" or \"dogfish.\"",
+      "summary": "Dogfish sharks are a huge, varied group that mostly lives in deep, cold water. Many have two sharp spines on their back and no anal fin, and some can even glow in the dark to hide from predators below them. This group includes both the slow, long-lived Greenland shark and the tiny cookiecutter shark that bites round plugs out of much bigger animals.",
+      "keyTraits": [
+        "No anal fin, unlike most other sharks",
+        "Two dorsal fins, often each with a sharp spine",
+        "Many species make their own light (bioluminescence)",
+        "Sizes range from the tiny dwarf lanternshark to the giant Greenland shark"
+      ],
+      "exampleSpecies": [
+        "Spiny dogfish (Squalus acanthias)",
+        "Greenland shark (Somniosus microcephalus)",
+        "Cookiecutter shark (Isistius brasiliensis)",
+        "Dwarf lanternshark (Etmopterus perryi)",
+        "Kitefin shark (Dalatias licha)"
+      ],
+      "speciesCount": "~130 species",
+      "emoji": "🔦"
+    },
+    {
+      "id": "pristiophoriformes",
+      "name": "Pristiophoriformes",
+      "commonName": "Sawsharks",
+      "meaning": "\"Saw bearer\" — from the Greek pristis (saw) and phoros (carrier), for their saw-like snout.",
+      "summary": "Sawsharks have a long, flat snout lined with pointy teeth on both sides, just like a saw. They also have two long feelers called barbels hanging underneath to help them find food hidden in the sand. They swing their saw from side to side to whack and stun small fish. (Careful — they're not the same as sawfish, which are actually rays!)",
+      "keyTraits": [
+        "A long, saw-shaped snout (rostrum) edged with teeth",
+        "A pair of whisker-like barbels for sensing buried prey",
+        "Five or six gill slits on the sides of the head",
+        "Different from sawfish, whose gills are underneath because they are rays"
+      ],
+      "exampleSpecies": [
+        "Longnose sawshark (Pristiophorus cirratus)",
+        "Shortnose sawshark (Pristiophorus nudipinnis)",
+        "Sixgill sawshark (Pliotrema warreni)",
+        "Japanese sawshark (Pristiophorus japonicus)"
+      ],
+      "speciesCount": "~10 species",
+      "emoji": "🪚"
+    },
+    {
+      "id": "squatiniformes",
+      "name": "Squatiniformes",
+      "commonName": "Angel sharks",
+      "meaning": "From the Latin squatina, an old name for a flat, ray-like shark.",
+      "summary": "Angel sharks are flat, wide sharks that look so much like rays that people sometimes mix them up. They spend most of their time buried in sand on the seafloor with only their eyes poking out, waiting to ambush fish that swim too close. Then they burst upward in a flash to snatch their meal.",
+      "keyTraits": [
+        "Flattened, ray-like body with big, wing-like pectoral fins",
+        "Ambush hunters that bury themselves in sand",
+        "Mouth at the very front of the head (rays' mouths are underneath)",
+        "Gill slits on the sides, showing they are true sharks"
+      ],
+      "exampleSpecies": [
+        "Pacific angelshark (Squatina californica)",
+        "Angelshark (Squatina squatina)",
+        "Japanese angelshark (Squatina japonica)",
+        "Sawback angelshark (Squatina aculeata)"
+      ],
+      "speciesCount": "~23 species",
+      "emoji": "😇"
+    },
+    {
+      "id": "heterodontiformes",
+      "name": "Heterodontiformes",
+      "commonName": "Bullhead sharks (horn sharks)",
+      "meaning": "\"Different teeth\" — from the Greek heteros (different) and odous (tooth).",
+      "summary": "Bullhead sharks are small, chunky sharks with a blunt, pig-like head and bony ridges above their eyes. Their name means 'different teeth' because they have sharp teeth in front for grabbing and flat teeth in back for crushing shellfish and sea urchins. Each of their two back fins also carries a sharp spine for defense.",
+      "keyTraits": [
+        "Blunt, wide head with ridges (crests) over the eyes",
+        "Two kinds of teeth: pointy for gripping, flat for crushing",
+        "A sharp spine on each of the two dorsal fins",
+        "Lay spiral, screw-shaped egg cases wedged into rocks"
+      ],
+      "exampleSpecies": [
+        "Horn shark (Heterodontus francisci)",
+        "Port Jackson shark (Heterodontus portusjacksoni)",
+        "Zebra bullhead shark (Heterodontus zebra)",
+        "Crested bullhead shark (Heterodontus galeatus)"
+      ],
+      "speciesCount": "~9 species",
+      "emoji": "🐷"
+    },
+    {
+      "id": "orectolobiformes",
+      "name": "Orectolobiformes",
+      "commonName": "Carpet sharks",
+      "meaning": "\"Stretched-out lobe\" — from the Greek orektos (stretched out) and lobos (lobe), describing their fins.",
+      "summary": "Carpet sharks get their name because many are covered in beautiful patterns that look like a fancy rug. This group is full of variety, from the flat, frilly wobbegongs that hide on the seafloor to the whale shark, the biggest fish in the entire ocean. Many have little whisker-like barbels near their nostrils to taste and feel for food.",
+      "keyTraits": [
+        "Often decorated with carpet-like patterns and colors",
+        "Barbels (feelers) near the nostrils for finding food",
+        "Mouth set ahead of the eyes, near the tip of the snout",
+        "Ranges from small bottom-dwellers to the giant, plankton-eating whale shark"
+      ],
+      "exampleSpecies": [
+        "Whale shark (Rhincodon typus)",
+        "Nurse shark (Ginglymostoma cirratum)",
+        "Zebra shark (Stegostoma tigrinum)",
+        "Tasselled wobbegong (Eucrossorhinus dasypogon)",
+        "Epaulette shark (Hemiscyllium ocellatum)"
+      ],
+      "speciesCount": "~45 species",
+      "emoji": "🐋"
+    },
+    {
+      "id": "lamniformes",
+      "name": "Lamniformes",
+      "commonName": "Mackerel sharks",
+      "meaning": "From Lamna, a Greek name for a shark, linked to Lamia, a mythical sea monster.",
+      "summary": "Mackerel sharks include some of the most famous sharks of all, like the great white and the super-fast mako. Several of them can keep their bodies warmer than the water around them, which helps them swim quickly and hunt in cold seas. The group also has gentle giants like the basking shark, which just cruises along with its mouth open to filter tiny plankton.",
+      "keyTraits": [
+        "Many keep their bodies warmer than the water (regional endothermy)",
+        "Powerful, streamlined bodies built for fast swimming",
+        "Two dorsal fins, an anal fin, and five gill slits",
+        "Includes huge filter-feeders and strange deep-sea forms like the goblin shark"
+      ],
+      "exampleSpecies": [
+        "Great white shark (Carcharodon carcharias)",
+        "Shortfin mako (Isurus oxyrinchus)",
+        "Basking shark (Cetorhinus maximus)",
+        "Common thresher (Alopias vulpinus)",
+        "Goblin shark (Mitsukurina owstoni)"
+      ],
+      "speciesCount": "~15 species",
+      "emoji": "🦈"
+    },
+    {
+      "id": "carcharhiniformes",
+      "name": "Carcharhiniformes",
+      "commonName": "Ground sharks",
+      "meaning": "\"Jagged nose\" — from the Greek karcharos (sharp/jagged) and rhinos (nose).",
+      "summary": "Ground sharks are the biggest shark group of all, with more kinds than any other order. It includes lots of sharks you've probably heard of, like tiger sharks, bull sharks, blue sharks, and the odd, wide-headed hammerheads. A special feature is a see-through 'eyelid' that slides across their eye to protect it while they hunt.",
+      "keyTraits": [
+        "The largest shark order, with the most species by far",
+        "A protective third eyelid (nictitating membrane) over the eye",
+        "Two dorsal fins, an anal fin, and five gill slits",
+        "Includes requiem sharks, hammerheads, and catsharks"
+      ],
+      "exampleSpecies": [
+        "Tiger shark (Galeocerdo cuvier)",
+        "Bull shark (Carcharhinus leucas)",
+        "Blue shark (Prionace glauca)",
+        "Scalloped hammerhead (Sphyrna lewini)",
+        "Small-spotted catshark (Scyliorhinus canicula)"
+      ],
+      "speciesCount": "~290 species",
+      "emoji": "🔨"
+    }
+  ],
+  "species": [
+    {
+      "id": "bluntnose-sixgill-shark",
+      "commonName": "Bluntnose Sixgill Shark",
+      "scientificName": "Hexanchus griseus",
+      "order": "Hexanchiformes",
+      "family": "Hexanchidae",
+      "maxLength_m": 5.5,
+      "typicalLength_m": 3.5,
+      "weight_kg": 590,
+      "lifespan_years": 80,
+      "diet": "Fish, rays, smaller sharks, squid, crabs, seals, and carcasses that sink to the deep seafloor",
+      "habitat": "Deep continental shelves, slopes, and seamounts, from the twilight zone down into the deep sea",
+      "distribution": "Worldwide in temperate and tropical seas",
+      "depthRange": "0-2500 m",
+      "depthMax_m": 2500,
+      "conservationCode": "NT",
+      "conservationStatus": "Near Threatened",
+      "dangerLevel": 1,
+      "dangerNote": "Huge but gentle and rarely encountered; it lives too deep to pose any real threat to people.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "One of the few sharks with six gill slits instead of five - a deep-sea giant almost unchanged since the age of dinosaurs.",
+      "description": "Deep down where sunlight never reaches, a heavy, slow-moving giant glides through the dark: the bluntnose sixgill shark. It can grow to about 5.5 metres - longer than a car - with a thick body, a broad rounded snout, and a single set of six gill slits where almost every other shark has just five. Those extra gills are a clue to how ancient it is; its family has cruised the deep sea almost unchanged for over 100 million years.\n\nBy day it rests in the cold blackness, often 200 to 1,100 metres down, but on many nights it rises toward shallower water to hunt. It isn't fussy: it eats fish, rays, smaller sharks, squid, crabs, seals, and even the sunken carcasses of whales. Its big eyes shine an eerie green in a submarine's lights, tuned to catch the faintest glimmer in the dark.\n\nBecause it lives so deep, hardly anyone ever meets a sixgill in the wild, and it's far too calm and slow to be a danger to people. Most of what we know comes from deep-diving submersibles and remote cameras - every encounter is a rare peek into one of the least-explored parts of our planet.",
+      "funFacts": [
+        "Most sharks have five gill slits; the sixgill has six, a leftover from an ancient family so unchanged that fossils over 100 million years old look almost identical.",
+        "Its eyes glow a ghostly blue-green in the dark, thanks to a mirror-like layer that helps it see in near-total blackness.",
+        "It makes some of the deepest dives of any shark, recorded more than 2,500 metres (about 1.5 miles) down.",
+        "A single female can carry an enormous litter, sometimes more than 100 pups at once."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "broadnose-sevengill-shark",
+      "commonName": "Broadnose Sevengill Shark",
+      "scientificName": "Notorynchus cepedianus",
+      "order": "Hexanchiformes",
+      "family": "Hexanchidae",
+      "maxLength_m": 3,
+      "typicalLength_m": 2,
+      "weight_kg": 107,
+      "lifespan_years": 30,
+      "diet": "Fish, other sharks, rays, seals, and carrion, sometimes run down in cooperative packs",
+      "habitat": "Shallow coastal bays, estuaries, and kelp forests, plus deeper waters offshore",
+      "distribution": "Temperate coastal waters worldwide except the North Atlantic - off South Africa, Australia, New Zealand, East Asia, and the Pacific coasts of the Americas",
+      "depthRange": "0-570 m",
+      "depthMax_m": 570,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Generally calm but bold and curious; it has nipped divers who provoked or cornered it, though no human deaths are known.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Seven gill slits, a single dorsal fin, and a rare talent for hunting in coordinated packs.",
+      "description": "Count the gill slits on most sharks and you'll get five. The broadnose sevengill has seven - a rare, old-fashioned feature that makes it look like it swam straight out of prehistory. It has a wide, blunt head, a single dorsal fin set far back near the tail, and a silvery-grey body dusted with tiny black and white speckles, like a shark sprinkled with pepper and stars. Big ones reach about 3 metres long.\n\nUnlike its deep-sea cow-shark cousins, the sevengill loves the shallows, patrolling bays, estuaries, and kelp forests close to shore. It's also one of the very few sharks known to hunt as a team: several sevengills will sometimes circle together to overpower prey bigger than themselves, including fur seals and other sharks.\n\nBold and curious, sevengills will swim close to check out divers, and they have nipped people who cornered or provoked them - but no one has ever been killed by one. Watching the calm, starry-flanked shape of a sevengill glide through a kelp forest is one of the coolest sights in the temperate sea.",
+      "funFacts": [
+        "It has seven gill slits instead of the usual five, making it one of only a handful of shark species on Earth with more than six.",
+        "It sometimes hunts in packs, with several sharks working together to overwhelm prey as large as fur seals and other sharks.",
+        "Its speckled body - dark on top, pale below, dusted with black and white spots - is camouflage for hunting in murky coastal water.",
+        "It belongs to one of the most ancient shark lineages alive, so similar to dinosaur-era fossils that it's nicknamed a 'living fossil.'"
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "frilled-shark",
+      "commonName": "Frilled Shark",
+      "scientificName": "Chlamydoselachus anguineus",
+      "order": "Hexanchiformes",
+      "family": "Chlamydoselachidae",
+      "maxLength_m": 2,
+      "typicalLength_m": 1.5,
+      "weight_kg": 8,
+      "lifespan_years": 25,
+      "diet": "Mainly squid and other cephalopods, plus deep-sea bony fish and small sharks",
+      "habitat": "Near the bottom of the deep open ocean, along outer continental shelves and slopes",
+      "distribution": "Scattered, patchy spots across the Atlantic and Pacific Oceans",
+      "depthRange": "50-1500 m",
+      "depthMax_m": 1500,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless to people - it lives far too deep for anyone to meet one while swimming.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "An eel-bodied 'living fossil' with about 300 trident-shaped teeth and the longest pregnancy of any backboned animal.",
+      "description": "With a long, snake-like body, ruffly red gills, and a mouth full of glittering teeth, the frilled shark looks more like a creature from a fairy tale than a real animal. It lives deep in the open ocean, usually 500 to 1,000 metres down, and grows to about 2 metres long. Scientists call it a 'living fossil' because its lineage has barely changed for tens of millions of years.\n\nInside that gaping mouth are around 300 teeth, each shaped like a tiny three-pointed trident and set in 25 neat rows - perfect for hooking soft, slippery squid, its favourite meal. Many researchers think it hunts by curling up and then lunging forward like a striking snake, swallowing prey almost whole.\n\nThe frilled shark also holds an astonishing record: a single pregnancy may last around three and a half years, the longest of any animal with a backbone. Living far below where people ever swim, it's completely harmless to us - and so strange-looking that some people believe old sailors' tales of sea serpents may really have been glimpses of this shark.",
+      "funFacts": [
+        "It has about 300 needle-sharp teeth, each shaped like a tiny three-pointed trident, arranged in 25 rows to snag slippery squid.",
+        "Its pregnancy may last around three and a half years, the longest gestation of any known animal with a backbone.",
+        "Rather than chasing prey, it can bend its snake-like body and lunge forward like a striking snake to swallow victims nearly whole.",
+        "Named for the six pairs of frilly gill slits along its throat, it looks so eerie that some old 'sea serpent' sightings may really have been frilled sharks."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "longnose-sawshark",
+      "commonName": "Longnose Sawshark",
+      "scientificName": "Pristiophorus cirratus",
+      "order": "Pristiophoriformes",
+      "family": "Pristiophoridae",
+      "maxLength_m": 1.4,
+      "typicalLength_m": 1,
+      "weight_kg": 7,
+      "lifespan_years": 15,
+      "diet": "Small bottom fish, shrimp, squid, and crustaceans found with its barbels and electric sensors",
+      "habitat": "Sandy and muddy seabeds on the continental shelf",
+      "distribution": "Temperate coastal waters of southern Australia",
+      "depthRange": "40-310 m",
+      "depthMax_m": 310,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to humans; its saw is a tool for finding and stunning small prey, not a weapon against people.",
+      "sizeClass": "small",
+      "distinctiveFeature": "A long, tooth-edged saw for a snout, tipped with whisker feelers - and it's a shark, not a sawfish.",
+      "description": "The longnose sawshark carries its own built-in tool: a long, flat snout lined on both edges with sharp teeth, exactly like a slender saw. Halfway along that saw hang two whisker-like feelers called barbels, which it drags over the seabed to taste and feel for hidden meals. It's a small, gentle shark - only about 1.4 metres long - that cruises the sandy bottoms off southern Australia.\n\nHere's a common mix-up: a sawshark is NOT a sawfish. Sawfish are enormous flat rays, but the sawshark is a true shark, with gill slits on the sides of its head. Its saw isn't a weapon against people at all - it's a hunting tool, packed with tiny sensors that pick up the faint electric signals of fish buried in the sand, which the shark then slashes free with a quick side-to-side swipe.\n\nEven the babies are remarkable: newborn sawsharks come out with their saw teeth folded flat against the snout so they don't hurt their mother during birth, then the teeth spring upright once they're safely out. Harmless, whiskered, and armed with a living saw, it's one of the ocean's most underrated sharks.",
+      "funFacts": [
+        "Two long, whisker-like feelers called barbels dangle from the middle of its saw to taste and feel for prey hidden in the sand.",
+        "Its snout is studded with tiny electrical sensors that detect the faint muscle twitches of fish buried under the seabed.",
+        "Pups are born with their saw teeth folded flat against the snout so they don't cut their mother, then the teeth pop upright soon after birth.",
+        "It's a real shark, not a sawfish: sawfish are giant flat rays, while the sawshark is small with gill slits on the sides of its head."
+      ],
+      "emoji": "🪚"
+    },
+    {
+      "id": "pacific-angelshark",
+      "commonName": "Pacific Angelshark",
+      "scientificName": "Squatina californica",
+      "order": "Squatiniformes",
+      "family": "Squatinidae",
+      "maxLength_m": 1.5,
+      "typicalLength_m": 1,
+      "weight_kg": 27,
+      "lifespan_years": 35,
+      "diet": "Ambushed bony fish such as croakers and flatfish, plus squid and crustaceans",
+      "habitat": "Sandy and muddy flats near rocky reefs and kelp beds on the continental shelf",
+      "distribution": "Eastern Pacific from Alaska to the Gulf of California, with separate populations off Central and South America",
+      "depthRange": "3-200 m",
+      "depthMax_m": 200,
+      "conservationCode": "NT",
+      "conservationStatus": "Near Threatened",
+      "dangerLevel": 2,
+      "dangerNote": "Not aggressive, but a buried one can give a quick, sharp bite if stepped on or grabbed; no fatalities have ever been recorded.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "A flat, ray-like shark that hides under the sand and ambushes prey with a lightning-fast upward snap.",
+      "description": "If you swam over a sandy seabed in the eastern Pacific, you could pass right over a Pacific angelshark and never know it. Flattened like a stingray, with broad wing-like fins, it settles onto the bottom and shrugs a blanket of sand over itself until only its eyes poke out. There it waits - sometimes for days - perfectly hidden and perfectly patient.\n\nWhen a fish drifts within reach, the angelshark explodes upward, snapping its trap-like jaws shut in about a tenth of a second, one of the fastest strikes in the shark world. It grows to around 1.5 metres and, despite looking so much like a ray, it's a true shark: the giveaway is that its gills are on the sides of its head, not tucked underneath.\n\nAngelsharks aren't interested in people and won't chase you, but a buried one can give a quick, sharp bite if it's stepped on or grabbed - so the rule is simply to admire, not touch. No one has ever been killed by one, and watching this sandy ambush-master melt into the seafloor is pure ocean magic.",
+      "funFacts": [
+        "It buries itself in sand with only its eyes poking out and can lie perfectly still for days, waiting to ambush a passing fish.",
+        "When prey swims close, it snaps upward in about one-tenth of a second, one of the fastest strikes of any shark.",
+        "It looks almost exactly like a stingray, but it's a true shark - the giveaway is gills on the sides of its head instead of underneath.",
+        "Mothers give birth to as many as 10 or more live pups after carrying them for about 10 months."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "spiny-dogfish",
+      "commonName": "Spiny Dogfish",
+      "scientificName": "Squalus acanthias",
+      "order": "Squaliformes",
+      "family": "Squalidae",
+      "maxLength_m": 1.6,
+      "typicalLength_m": 1,
+      "weight_kg": 9,
+      "lifespan_years": 50,
+      "diet": "Small schooling fish like herring and capelin, plus squid, crabs, and jellyfish",
+      "habitat": "Temperate coastal and continental-shelf waters, usually near the bottom",
+      "distribution": "Temperate and subarctic seas worldwide, in both the northern and southern hemispheres",
+      "depthRange": "0–900 m",
+      "depthMax_m": 900,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Harmless to swimmers, but the two mildly venomous dorsal spines can jab a painful wound if the shark is handled.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "Two venomous spines — one in front of each dorsal fin — for self-defense.",
+      "description": "Don't let the small size fool you — the spiny dogfish is one of the most successful sharks on Earth, cruising the cool coastal waters of both hemispheres in enormous schools that can number in the thousands. They hunt like a wolf pack, working together to herd and gulp down fish, squid, and jellyfish.\n\nTucked in front of each of its two dorsal fins is a sharp, mildly venomous spine. When a predator grabs it, the dogfish arches its body and jabs — a clever bit of armor that earns it the 'spiny' name. These little sharks are also incredibly long-lived and very slow to grow up.\n\nScientists have tracked spiny dogfish making journeys of thousands of kilometers, and some individuals are thought to live well past 50 years. That means a single shark in a passing school could easily be older than your grandparents.",
+      "funFacts": [
+        "They form some of the largest schools of any shark, often sorted by size and sex.",
+        "Their pregnancy lasts about 18 to 24 months — one of the longest of any animal on Earth.",
+        "Each of their two dorsal fins carries a venomous spine used purely for defense.",
+        "They can live 50 years or more, making them one of the longest-lived sharks in the ocean."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "greenland-shark",
+      "commonName": "Greenland Shark",
+      "scientificName": "Somniosus microcephalus",
+      "order": "Squaliformes",
+      "family": "Somniosidae",
+      "maxLength_m": 6.4,
+      "typicalLength_m": 4,
+      "weight_kg": 1000,
+      "lifespan_years": 400,
+      "diet": "Fish, squid, seals, and carrion — both a slow ambush predator and a scavenger",
+      "habitat": "Cold, deep Arctic and North Atlantic waters",
+      "distribution": "North Atlantic and Arctic Oceans, from Canada and Greenland to Norway and Russia",
+      "depthRange": "0–2200 m",
+      "depthMax_m": 2200,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 1,
+      "dangerNote": "Far too slow and deep-dwelling to threaten people, with no confirmed attacks; its flesh, however, is toxic if eaten fresh.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "The longest-lived vertebrate on Earth, aging into the centuries.",
+      "description": "Meet the oldest-living animal with a backbone on the planet. Deep in the freezing waters of the Arctic and North Atlantic glides the Greenland shark, a giant that can grow longer than a car and weigh as much as a small one. It moves in ultra-slow motion — barely one kilometer per hour — earning it the nickname 'sleeper shark.'\n\nScientists studying the tissue of these sharks discovered something astonishing: they can live for centuries. The oldest one they measured was estimated at around 400 years old, meaning it may have been swimming when Shakespeare was alive. They grow only about a centimeter a year and don't have babies until they're roughly 150.\n\nHow does such a slow shark find food? Mostly by scavenging — but seals, fish, and even the remains of reindeer and polar bears have turned up in their stomachs. And many Greenland sharks are nearly blind, thanks to a parasite that dangles from their eyes.",
+      "funFacts": [
+        "It is the longest-lived vertebrate known to science, with lifespan estimates of 250 to 500 years.",
+        "It swims so slowly that researchers call it a 'sleeper shark,' yet sleeping seals still end up as meals.",
+        "Its flesh is toxic when fresh; in Iceland it is buried and fermented for months to make a dish called hákarl.",
+        "A parasite clings to its eyeball, and the shark barely uses its eyes anyway — it hunts by smell in the pitch-black deep."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "cookiecutter-shark",
+      "commonName": "Cookiecutter Shark",
+      "scientificName": "Isistius brasiliensis",
+      "order": "Squaliformes",
+      "family": "Dalatiidae",
+      "maxLength_m": 0.5,
+      "typicalLength_m": 0.42,
+      "weight_kg": 0.5,
+      "lifespan_years": 15,
+      "diet": "Round plug-shaped bites out of large fish and marine mammals, plus whole squid",
+      "habitat": "Open ocean twilight zone; a nightly vertical migrant that rises toward the surface after dark",
+      "distribution": "Warm tropical and subtropical oceans worldwide, mostly far from shore",
+      "depthRange": "0–3700 m",
+      "depthMax_m": 3700,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 2,
+      "dangerNote": "Tiny but capable of biting; a few rare bites on open-water swimmers are documented, though the small wounds are not life-threatening.",
+      "sizeClass": "small",
+      "distinctiveFeature": "Carves round, cookie-shaped plugs of flesh out of animals far bigger than itself.",
+      "description": "Small, glowing, and more than a little sneaky — the cookiecutter shark is a deep-sea biter with one of the strangest feeding tricks in the entire ocean. Only about the length of a ruler, it doesn't chase big prey. Instead, it sneaks up on tuna, dolphins, seals, and even great white sharks and whales, latches on with its suction-cup lips, and spins its whole body to scoop out a perfectly round plug of flesh — like a living cookie cutter.\n\nBy day it hides thousands of feet down in the dark; at night it rises toward the surface to feed. Its belly glows with a soft green light that erases its shape when seen from below, but a dark 'collar' around its throat stays unlit. Scientists think this dark patch may look like a small fish to lure bigger hunters close — and then, surprise.\n\nFor its size, it has some of the biggest teeth of any shark. Its lower teeth are fused into a single saw-like blade, and when they wear out, it swallows the whole set at once and grows a brand-new one.",
+      "funFacts": [
+        "It leaves round, crater-like bite marks on tuna, whales, dolphins, seals, and even other sharks.",
+        "Its bites have damaged the rubber sonar domes of U.S. Navy submarines and undersea cables.",
+        "Its glowing belly hides it from below, while a dark 'collar' may act as bait to draw prey in close.",
+        "It swallows its own worn-out lower teeth in one piece, probably to recycle the calcium."
+      ],
+      "emoji": "🍪"
+    },
+    {
+      "id": "kitefin-shark",
+      "commonName": "Kitefin Shark",
+      "scientificName": "Dalatias licha",
+      "order": "Squaliformes",
+      "family": "Dalatiidae",
+      "maxLength_m": 1.8,
+      "typicalLength_m": 1.2,
+      "weight_kg": 8,
+      "lifespan_years": 25,
+      "diet": "Bony fish, smaller sharks and rays, squid, and crustaceans",
+      "habitat": "Deep continental slopes, cruising close to the seafloor",
+      "distribution": "Scattered worldwide in deep temperate and tropical waters, including the Mediterranean Sea",
+      "depthRange": "40–1800 m",
+      "depthMax_m": 1800,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 1,
+      "dangerNote": "A deep-water species that poses no threat to people; encounters with humans are essentially unheard of.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "The largest glow-in-the-dark vertebrate known to science.",
+      "description": "The kitefin shark looks like a slow, chocolate-brown torpedo drifting along the deep slopes of the sea — but it holds a glowing world record. In 2021, scientists confirmed it as the largest known luminous vertebrate on Earth: a shark up to nearly 1.8 meters long that makes its own light.\n\nLiving in the twilight and dark zones hundreds of meters down, the kitefin glows a gentle blue-green from its underside. This 'counter-illumination' cancels out its silhouette when seen from below, helping it sneak up on prey while staying hidden from predators.\n\nDon't mistake that slow drift for weakness. The kitefin is a fierce deep-water hunter, eating fish, squid, and even other sharks — sometimes taking bites out of animals bigger than itself with its large, blade-like lower teeth.",
+      "funFacts": [
+        "It is the largest known bioluminescent (glowing) vertebrate, confirmed in a 2021 study off New Zealand.",
+        "Its light comes from thousands of tiny light-producing organs called photophores in its skin.",
+        "Its huge, oil-filled liver acts like a built-in float, letting it hover almost motionless to save energy.",
+        "It hunts prey close to its own size, including other sharks, using powerful cutting teeth."
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "dwarf-lanternshark",
+      "commonName": "Dwarf Lanternshark",
+      "scientificName": "Etmopterus perryi",
+      "order": "Squaliformes",
+      "family": "Etmopteridae",
+      "maxLength_m": 0.21,
+      "typicalLength_m": 0.18,
+      "weight_kg": 0.015,
+      "lifespan_years": 15,
+      "diet": "Likely tiny shrimp, krill, and small fish (still poorly known)",
+      "habitat": "Upper continental slopes in the deep sea",
+      "distribution": "Caribbean Sea off Colombia and Venezuela — the only place it has ever been found",
+      "depthRange": "280–440 m",
+      "depthMax_m": 440,
+      "conservationCode": "DD",
+      "conservationStatus": "Data Deficient",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless — a fully grown adult is smaller than a human hand.",
+      "sizeClass": "small",
+      "distinctiveFeature": "One of the world's smallest sharks — and it glows in the dark.",
+      "description": "Say hello to one of the smallest sharks in the entire world. The dwarf lanternshark is so tiny it could rest in the palm of your hand — a fully grown adult is only about 20 centimeters, shorter than a pencil. It lives deep on the underwater slopes off the coast of Colombia and Venezuela, in a corner of the sea that humans have barely explored.\n\nIts name says it all: this little shark makes its own light. Special glowing organs line its belly and the edges of its fins, producing a soft glow in the darkness. Down in the deep, that light may hide the shark from predators lurking below, and might also help it find others of its own kind.\n\nFor such a mysterious animal, scientists still know surprisingly little — we're not even sure how long it lives or exactly what it eats. It remains one of the ocean's tiniest, best-kept secrets.",
+      "funFacts": [
+        "It is often called the smallest shark in the world, at only about 20 centimeters long.",
+        "It glows in the dark using light organs along its belly and fins.",
+        "It is known only from a single small area of the Caribbean Sea off Colombia and Venezuela.",
+        "So little is known about it that scientists list it as 'Data Deficient' — we can't yet tell if it's endangered."
+      ],
+      "emoji": "🔦"
+    },
+    {
+      "id": "portuguese-dogfish",
+      "commonName": "Portuguese Dogfish",
+      "scientificName": "Centroscymnus coelolepis",
+      "order": "Squaliformes",
+      "family": "Somniosidae",
+      "maxLength_m": 1.2,
+      "typicalLength_m": 0.9,
+      "weight_kg": 8,
+      "lifespan_years": 60,
+      "diet": "Squid, deep-sea fish, and scavenged carcasses that sink from above",
+      "habitat": "Deep continental slopes and abyssal depths near the seafloor",
+      "distribution": "Atlantic, Mediterranean, and Pacific Oceans in deep water worldwide",
+      "depthRange": "270–3675 m",
+      "depthMax_m": 3675,
+      "conservationCode": "NT",
+      "conservationStatus": "Near Threatened",
+      "dangerLevel": 1,
+      "dangerNote": "Lives far too deep to ever encounter a person and poses no danger to humans.",
+      "sizeClass": "small",
+      "distinctiveFeature": "One of the deepest-living sharks known, thriving miles beneath the surface.",
+      "description": "If you want to find the Portuguese dogfish, you'll have to go deep — really deep. This stocky, dark-skinned shark is one of the deepest-living sharks ever recorded, found more than 3,600 meters down, where the water is freezing, pitch-black, and crushing with pressure. It thrives in a world where almost nothing else can survive.\n\nIts smooth, velvety skin and big oil-filled liver help it glide slowly through the abyss as it hunts squid and fish and scavenges whatever drifts down from above — including the enormous bodies of dead whales. Its large green eyes soak up the faintest trace of light, helping it spot a meal in near-total darkness.\n\nAt those depths, the weight of the water above would flatten most machines, yet this shark cruises along completely unbothered — a quiet master of the deepest, darkest neighborhoods of the ocean.",
+      "funFacts": [
+        "It is one of the deepest-dwelling sharks known, found more than 3,600 meters below the surface.",
+        "It survives pressure hundreds of times greater than at sea level — enough to crush most submarines.",
+        "It scavenges the carcasses of whales and other large animals that sink to the seafloor.",
+        "Its oversized, oil-filled liver works like a life jacket, keeping it buoyant so it barely has to swim."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "horn-shark",
+      "commonName": "Horn Shark",
+      "scientificName": "Heterodontus francisci",
+      "order": "Heterodontiformes",
+      "family": "Heterodontidae",
+      "maxLength_m": 1.2,
+      "typicalLength_m": 0.95,
+      "weight_kg": 10,
+      "lifespan_years": 25,
+      "diet": "Sea urchins, crabs, snails and other molluscs, marine worms, and small fish",
+      "habitat": "Rocky reefs, kelp beds, and sandy flats in shallow coastal water",
+      "distribution": "Eastern Pacific, from California (USA) south to the Gulf of California, Mexico",
+      "depthRange": "2-200 m",
+      "depthMax_m": 200,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to people; it is a slow, shy bottom-dweller, though its stout dorsal spines can prick a careless hand and it may nip if grabbed.",
+      "sizeClass": "small",
+      "distinctiveFeature": "A sharp spine stands guard in front of each dorsal fin, and its teeth are often stained purple from a diet of sea urchins.",
+      "description": "The horn shark is a small, slow-moving bottom shark of California and Baja Mexico's rocky reefs and kelp forests. By day it wedges itself into a favorite crevice; by night it prowls the seafloor hunting hard-shelled snacks. Its scientific name Heterodontus means 'different teeth' - small pointed teeth up front to grab prey, and broad flat molars in back to crush urchins and shellfish.\n\nTwo sharp spines, one in front of each dorsal fin, give this shark its name and its defense: a mouthful of horn shark is a painful surprise for any bigger fish. It eats so many purple sea urchins that its own teeth are often stained purple.\n\nFemales lay a spiral, screw-shaped egg case and wedge it into a rock crack so it won't wash away. Horn sharks are true homebodies, often returning to the exact same resting spot night after night.",
+      "funFacts": [
+        "Its teeth are often stained purple because it eats so many purple sea urchins.",
+        "The name Heterodontus means 'different teeth' - it has grasping teeth in front and crushing plates in back.",
+        "Females lay a spiral, corkscrew-shaped egg case and screw it into rock crevices so it stays put.",
+        "It's a creature of habit, often returning to the exact same resting crevice night after night."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "port-jackson-shark",
+      "commonName": "Port Jackson Shark",
+      "scientificName": "Heterodontus portusjacksoni",
+      "order": "Heterodontiformes",
+      "family": "Heterodontidae",
+      "maxLength_m": 1.65,
+      "typicalLength_m": 1.2,
+      "weight_kg": 12,
+      "lifespan_years": 30,
+      "diet": "Sea urchins, molluscs, crustaceans, sea stars and other echinoderms, and small fish",
+      "habitat": "Rocky reefs, seagrass beds, and sandy bottoms in cool temperate seas",
+      "distribution": "Temperate coastal waters of southern Australia",
+      "depthRange": "0-275 m",
+      "depthMax_m": 275,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to humans; docile and reluctant to bite, but its dorsal fin spines are sharp and it will crunch down hard if handled.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "Bold dark markings strap across its body like a leather harness or bridle.",
+      "description": "With dark straps crossing its body like a leather harness, the Port Jackson shark is one of the most recognizable sharks in Australia's cool southern seas. It's a bullhead shark, built low and blunt for a life spent nosing along rocky reefs and sandy bottoms in search of shellfish, urchins, and crabs.\n\nOne of its coolest tricks is being able to breathe while its mouth is full: it pumps water in through the first gill slit and out the rest, so it can keep crushing a spiky urchin without stopping for a 'breath.' Its teeth even change shape as it grows, from sharp points in youngsters to flat, stony crushers in adults.\n\nEvery year thousands migrate along the coast and return to the very same reef to breed, laying dark corkscrew egg cases they screw into rock crevices. Some individuals have been tracked coming back to the same reef year after year.",
+      "funFacts": [
+        "It can breathe while eating, pumping water in through its first gill slit so it can keep crushing spiky urchins.",
+        "Bold dark bands wrap its body like a harness or bridle, making it easy to recognize.",
+        "It migrates hundreds of kilometres and returns to the very same reef to breed each year.",
+        "Its egg case is a dark spiral 'corkscrew' the female wedges into rock cracks."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "epaulette-shark",
+      "commonName": "Epaulette Shark",
+      "scientificName": "Hemiscyllium ocellatum",
+      "order": "Orectolobiformes",
+      "family": "Hemiscylliidae",
+      "maxLength_m": 1.07,
+      "typicalLength_m": 0.8,
+      "weight_kg": 2,
+      "lifespan_years": 20,
+      "diet": "Marine worms, crabs, shrimp, and small fish",
+      "habitat": "Shallow coral reef flats and tide pools",
+      "distribution": "Shallow reefs of northern Australia and southern New Guinea, including the Great Barrier Reef",
+      "depthRange": "0-50 m",
+      "depthMax_m": 50,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless to people - small, gentle, and far more interested in walking the reef flats than in anything a diver is doing.",
+      "sizeClass": "small",
+      "distinctiveFeature": "Walks across the reef on its fins and wears two big false-eye spots behind its head.",
+      "description": "Meet the shark that walks. The epaulette shark lives on shallow coral reef flats around Australia and New Guinea, and when the tide drops it doesn't panic - it wriggles and 'walks' across the exposed reef on its paddle-like fins, sometimes even crossing patches of open air to reach the next tide pool.\n\nIt's named for the two large black spots behind its head, like the fancy shoulder badges (epaulettes) on a uniform. Those false 'eyes' make the little shark look like the face of something much bigger and scarier to a would-be predator.\n\nTrapped tide pools can run dangerously low on oxygen at night, but the epaulette shark is a champion survivor. It can slow its heartbeat and even shut down parts of its brain to get by on almost no oxygen for up to two hours - a superpower scientists study to help understand human brain injury.",
+      "funFacts": [
+        "It can walk on its fins across the reef - and even briefly over dry land - to reach the next tide pool.",
+        "It survives on almost no oxygen for up to two hours by slowing its heart and shutting down parts of its brain.",
+        "The two big black spots behind its head are fake 'eyes' that help scare off predators.",
+        "It's one of the very few sharks comfortable being out of the water for short stretches."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "tasselled-wobbegong",
+      "commonName": "Tasselled Wobbegong",
+      "scientificName": "Eucrossorhinus dasypogon",
+      "order": "Orectolobiformes",
+      "family": "Orectolobidae",
+      "maxLength_m": 1.8,
+      "typicalLength_m": 1.2,
+      "weight_kg": 12,
+      "lifespan_years": 25,
+      "diet": "Fish, crabs and other crustaceans, and even other sharks, caught by ambush",
+      "habitat": "Coral reefs, caves, and channels",
+      "distribution": "Northern Australia, New Guinea, and nearby islands (Aru and Waigeo) in the western Pacific",
+      "depthRange": "0-50 m",
+      "depthMax_m": 50,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 2,
+      "dangerNote": "Not aggressive, but capable of a fast, powerful bite if stepped on or provoked; there are records of divers being bitten, though no confirmed fatalities.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "A beard of branching skin tassels rings its whole head, making it vanish into the reef.",
+      "description": "The tasselled wobbegong is the reef's master of disguise. A shaggy fringe of branching skin flaps rings its entire flattened head like a beard, breaking up its outline until the shark all but disappears against the coral. It spends its days lying perfectly still, waiting.\n\nWhen a fish wanders too close, the wobbegong strikes in a blink, its huge mouth and needle-like teeth snapping shut. It can even twitch its tail to lure curious fish within range - bait and ambush rolled into one. Thanks to its enormous, stretchy jaws, it can swallow prey nearly as big as itself.\n\nAlmost invisible and completely motionless, it's a carpet shark, named for the ornate, rug-like patterns on its skin. It has no interest in people, but a hidden wobbegong that gets stepped on or grabbed can deliver a lightning-fast, strong bite, so divers give them plenty of room.",
+      "funFacts": [
+        "A fringe of branching skin tassels rings its whole head, making it nearly invisible on the reef.",
+        "It wiggles its tail like a lure to trick curious fish into swimming close.",
+        "Its huge, stretchy mouth lets it swallow prey almost as big as itself, including other sharks.",
+        "It hunts entirely by ambush, lying motionless for hours until a meal comes to it."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "whitespotted-bamboo-shark",
+      "commonName": "Whitespotted Bamboo Shark",
+      "scientificName": "Chiloscyllium plagiosum",
+      "order": "Orectolobiformes",
+      "family": "Hemiscylliidae",
+      "maxLength_m": 0.95,
+      "typicalLength_m": 0.75,
+      "weight_kg": 3,
+      "lifespan_years": 25,
+      "diet": "Small fish, crustaceans, molluscs, and worms",
+      "habitat": "Coral reefs, tide pools, and shallow inshore waters",
+      "distribution": "Indo-West Pacific, from Japan and China south through Southeast Asia to Indonesia and India",
+      "depthRange": "0-50 m",
+      "depthMax_m": 50,
+      "conservationCode": "NT",
+      "conservationStatus": "Near Threatened",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to humans; a small, placid reef shark that poses no threat and is even kept in home aquariums.",
+      "sizeClass": "small",
+      "distinctiveFeature": "Dark bands sprinkled with white and bluish spots - and a talent for 'virgin births.'",
+      "description": "The whitespotted bamboo shark is a slender, gentle reef shark decorated with dark bands and a scatter of pale white and bluish spots. Small enough to fit in a home aquarium, it spends its nights creeping over the reef and reaching its whisker-like barbels into cracks to taste and feel for hidden crabs, worms, and little fish.\n\nLike its epaulette shark cousins, it can 'walk' across the bottom on its fins and tough out hours in shallow tide pools when the water runs low. Females lay leathery egg cases anchored to the reef.\n\nThis species has amazed scientists with 'virgin births': females kept alone, with no male anywhere near, have laid eggs that hatched into healthy pups - a rare ability called parthenogenesis. Because of habitat loss and fishing pressure, it is listed as Near Threatened.",
+      "funFacts": [
+        "Females have had 'virgin births' (parthenogenesis), laying eggs that hatched with no male involved.",
+        "It uses whisker-like barbels near its mouth to feel and taste for hidden prey.",
+        "It can walk on its fins and survive for hours in shallow tide pools.",
+        "It's small and hardy enough to be kept in home aquariums."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "zebra-shark",
+      "commonName": "Zebra Shark (Leopard Shark)",
+      "scientificName": "Stegostoma tigrinum",
+      "order": "Orectolobiformes",
+      "family": "Stegostomatidae",
+      "maxLength_m": 2.5,
+      "typicalLength_m": 1.8,
+      "weight_kg": 30,
+      "lifespan_years": 30,
+      "diet": "Snails and other molluscs, crabs and shrimp, small fish, and sea snakes",
+      "habitat": "Coral reefs and sandy flats in warm coastal waters",
+      "distribution": "Indo-West Pacific, from the Red Sea and East Africa across to Southeast Asia and northern Australia",
+      "depthRange": "0-62 m",
+      "depthMax_m": 62,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 1,
+      "dangerNote": "Gentle and harmless - divers routinely approach resting individuals, which simply glide away if disturbed.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "Striped like a zebra as a pup, spotted like a leopard as an adult - which is why it has two names.",
+      "description": "The zebra shark pulls off one of the ocean's best costume changes. Pups hatch dark brown with pale yellow stripes, looking just like little zebras, but as they grow the stripes break apart into hundreds of dark spots on a sandy body. That's why the grown-ups are also called leopard sharks.\n\nAn adult's tail is almost as long as the rest of its body, and it uses that flexible, ribbon-like shape to snake into narrow reef caves and crevices, sniffing out snails, crabs, and small fish. By day these gentle sharks often rest right on the sand, facing into the current to breathe, and divers can hover close without bothering them.\n\nSadly, heavy fishing for their fins and meat has made zebra sharks Endangered, and they have vanished from some reefs entirely. Aquariums around the world are now hatching pups from eggs and releasing them back into the wild to help the species recover.",
+      "funFacts": [
+        "Pups are striped like zebras, but adults are spotted like leopards - so it goes by two different names.",
+        "Its tail is almost as long as its whole body, perfect for snaking into reef crevices.",
+        "Some females have had 'virgin births,' producing healthy pups with no father.",
+        "Now Endangered, it's being bred in aquariums and released back to the wild to rebuild wild populations."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "whale-shark",
+      "commonName": "Whale shark",
+      "scientificName": "Rhincodon typus",
+      "order": "Orectolobiformes",
+      "family": "Rhincodontidae",
+      "maxLength_m": 18.8,
+      "typicalLength_m": 9.7,
+      "weight_kg": 21000,
+      "lifespan_years": 100,
+      "diet": "Filter feeder that strains plankton, krill, copepods, tiny fish, and fish and coral eggs from the water.",
+      "habitat": "Open ocean and warm coastal waters, often near the surface but ranging deep on dives.",
+      "distribution": "Tropical and warm-temperate seas worldwide, roughly between 30 degrees N and 35 degrees S; famous seasonal gatherings off Mexico, the Philippines, Australia, and the Maldives.",
+      "depthRange": "0-1,900 m",
+      "depthMax_m": 1928,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless to people; this gentle giant lets divers swim right alongside it.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "The largest fish alive today, as long as a school bus, covered in a one-of-a-kind pattern of pale spots.",
+      "description": "Meet the biggest fish in the entire ocean. A full-grown whale shark can stretch longer than a school bus and weigh as much as three or four elephants, yet it glides through the water in slow, calm motion. Its back is a deep blue-grey scattered with hundreds of white spots and stripes, and no two whale sharks share the same pattern, kind of like a swimming fingerprint.\n\nAs enormous as it is, this shark eats some of the tiniest food in the sea. It cruises with its huge mouth wide open, up to a metre and a half across, sucking in seawater and filtering out clouds of plankton and fish eggs through spongy pads inside its gills. It can strain thousands of litres of water an hour without ever needing to bite.\n\nWhale sharks are travellers, crossing entire oceans and diving nearly two kilometres down into the cold and dark. They grow slowly and live a very long time, which is exactly why they need our protection, because there are far fewer of them than there used to be.",
+      "funFacts": [
+        "Every whale shark's spot pattern is unique, so scientists identify individuals using software originally built by astronomers to map the stars.",
+        "It has around 3,000 teeth, each smaller than a match head, and it doesn't even use them to eat.",
+        "In 2020, researchers discovered whale sharks have tiny tooth-like scales covering their eyeballs to protect them, basically armour for their eyes.",
+        "One pregnant female was found carrying about 300 developing pups at once, earning her the nickname 'megamamma'."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "nurse-shark",
+      "commonName": "Nurse shark",
+      "scientificName": "Ginglymostoma cirratum",
+      "order": "Orectolobiformes",
+      "family": "Ginglymostomatidae",
+      "maxLength_m": 3,
+      "typicalLength_m": 2.4,
+      "weight_kg": 110,
+      "lifespan_years": 25,
+      "diet": "Bottom-feeder that vacuums up crustaceans, snails and clams, octopus, sea urchins, stingrays, and small fish.",
+      "habitat": "Shallow tropical and subtropical coral reefs, seagrass beds, mangroves, and sandy or rocky flats.",
+      "distribution": "Warm waters of the Americas and West Africa: the western Atlantic from Rhode Island to Brazil, the eastern Atlantic off West Africa, and the eastern Pacific from Baja California to Peru.",
+      "depthRange": "0-130 m",
+      "depthMax_m": 130,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Docile and uninterested in people, but it will deliver a strong, stubborn bite if grabbed or stepped on, so admire it without touching.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A slow, whiskered bottom-dweller that slurps prey out of crevices and can breathe while lying perfectly still.",
+      "description": "The nurse shark is the laid-back couch potato of the reef. During the day it rests on sandy bottoms or tucks under ledges, often piled up in cozy heaps with dozens of other nurse sharks stacked on top of one another. Two little whisker-like feelers called barbels dangle near its mouth, helping it taste and feel for hidden food.\n\nWhen night falls, this shark goes hunting. It has a small mouth but a clever trick, it presses its lips to the sea floor and sucks prey right out of cracks and crevices with a powerful slurp. The sound is so loud that people have compared it to a kissing smack, making the nurse shark one of the few sharks that actually makes noise. Its strong jaws then crush the shells of crabs, snails, and clams.\n\nUnlike many sharks that must keep swimming to breathe, a nurse shark can lie completely still and pump water over its gills, so it can nap on the bottom for hours. Gentle and unbothered, it usually ignores divers entirely, though it will defend itself if someone tugs its tail.",
+      "funFacts": [
+        "Nurse sharks are suction-feeding champions, slurping prey out of hiding spots with a smack loud enough to hear underwater.",
+        "They can pump water over their gills using openings called spiracles, which lets them rest motionless on the seafloor instead of swimming nonstop.",
+        "By day they gather in cuddle-piles, sometimes with 30 or more sharks resting stacked together under a single ledge.",
+        "Despite being calm and shy, they account for a lot of shark bites, almost always because a swimmer grabbed or cornered one first."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "tawny-nurse-shark",
+      "commonName": "Tawny nurse shark",
+      "scientificName": "Nebrius ferrugineus",
+      "order": "Orectolobiformes",
+      "family": "Ginglymostomatidae",
+      "maxLength_m": 3.2,
+      "typicalLength_m": 2.6,
+      "weight_kg": 130,
+      "lifespan_years": 30,
+      "diet": "Nocturnal reef hunter that suctions up octopus, squid, crustaceans, sea urchins, small fish, and even bits of coral.",
+      "habitat": "Indo-Pacific coral reefs, lagoons, reef channels, and sandy flats, resting in caves and under ledges by day.",
+      "distribution": "Indo-West Pacific, from the Red Sea and East Africa across to Southeast Asia, northern Australia, southern Japan, and many Pacific islands.",
+      "depthRange": "0-70 m",
+      "depthMax_m": 70,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Normally calm and even curious around divers, but powerful jaws mean it can bite hard if provoked or handled, so keep a respectful distance.",
+      "sizeClass": "large",
+      "distinctiveFeature": "The Indo-Pacific reef cousin of the nurse shark, and a phenomenally powerful suction feeder that can vacuum an octopus straight out of a coral crevice.",
+      "description": "The tawny nurse shark is the whiskered night-owl of Indo-Pacific reefs. Its smooth, rusty-brown to grey body is a bit more slender than its Atlantic cousin, with sleek, sickle-shaped fins and a pair of short barbels beneath its snout for sniffing out food. By day it snoozes in caves and under coral ledges, often bunched together with others, and by night it prowls the reef for a meal.\n\nWhat makes this shark truly amazing is its mouth. It is one of the ocean's most powerful suction feeders, using its small mouth and hugely expandable throat like a living vacuum cleaner to yank an octopus clean out of a rock crevice. This lets it inhale hidden prey that other predators simply can't reach.\n\nTawny nurse sharks are famously mellow and are sometimes so relaxed around divers that people can approach them closely. But they are still large and strong, and when caught they have even been known to squirt jets of water, so they deserve plenty of respect.",
+      "funFacts": [
+        "It is an incredibly powerful suction feeder, using its throat like a vacuum pump to slurp prey straight out of reef holes and crevices.",
+        "When hauled out of the water, tawny nurse sharks have been reported to spit or squirt jets of water, an unusual trick for a shark.",
+        "Before they are born, the developing pups feed on unfertilized eggs inside the mother, a nursery snack called oophagy.",
+        "It can 'walk' across the reef by pushing off with its muscular pectoral fins to squeeze into caves and resting spots."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "great-white-shark",
+      "commonName": "Great White Shark",
+      "scientificName": "Carcharodon carcharias",
+      "order": "Lamniformes",
+      "family": "Lamnidae",
+      "maxLength_m": 6,
+      "typicalLength_m": 4.5,
+      "weight_kg": 1900,
+      "lifespan_years": 70,
+      "diet": "Seals, sea lions, fish, rays, other sharks, dolphins, and carrion such as whale carcasses",
+      "habitat": "Coastal and offshore temperate seas, from the surf zone to the open ocean",
+      "distribution": "Temperate and subtropical waters worldwide, with famous hotspots off South Africa, southern Australia, California, and the northeastern United States",
+      "depthRange": "0-1,200 m",
+      "depthMax_m": 1200,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 5,
+      "dangerNote": "Responsible for the most recorded bites on humans of any shark, though attacks are rare and many are thought to be curious 'sample bites' rather than attempts to eat a person.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "The largest predatory fish alive, with a warm-blooded body built for explosive ambush attacks.",
+      "description": "The great white is the largest predatory fish on Earth, and it looks the part: a torpedo-shaped body that's slate-grey on top and snowy white underneath, tipped with a mouth full of serrated, triangular teeth that work like steak knives. Big females can stretch to about 6 meters, longer than a car, and weigh close to two tonnes.\n\nHere's the surprise: great whites are warm-blooded in a way most fish are not. A special web of blood vessels traps the heat their swimming muscles make, keeping their core up to 10-14 degrees C warmer than the sea around them. That built-in heater lets them ambush seals with bursts of speed so powerful they sometimes launch their whole body clear out of the water, a move called breaching.\n\nThey are also careful, curious hunters, not the mindless monsters from movies. Great whites can live around 70 years, cross entire oceans on yearly migrations, and dive nearly a kilometer down into the dark.",
+      "funFacts": [
+        "They can detect the faint electric fields given off by hidden prey using jelly-filled pores on their snout called ampullae of Lorenzini, letting them 'feel' a heartbeat buried in the sand.",
+        "Great whites grow and shed thousands of teeth in a lifetime; rows of replacements fold up behind the front teeth and swing forward like a conveyor belt.",
+        "One tagged great white named Nicole swam from South Africa to Australia and back, roughly 20,000 km, in about nine months.",
+        "Newborn pups are already about 1.2 to 1.5 meters long and are completely on their own from the moment they are born."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "shortfin-mako",
+      "commonName": "Shortfin Mako",
+      "scientificName": "Isurus oxyrinchus",
+      "order": "Lamniformes",
+      "family": "Lamnidae",
+      "maxLength_m": 4,
+      "typicalLength_m": 3,
+      "weight_kg": 570,
+      "lifespan_years": 30,
+      "diet": "Fast open-ocean fish such as tuna, mackerel, and swordfish, plus squid and smaller sharks",
+      "habitat": "Open ocean (pelagic), from the surface down into deep water",
+      "distribution": "Worldwide in tropical and temperate seas, mostly far from shore",
+      "depthRange": "0-750 m",
+      "depthMax_m": 750,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 3,
+      "dangerNote": "Extremely fast and powerful and occasionally implicated in rare bites, mostly involving anglers who have hooked one; attacks on swimmers are very uncommon.",
+      "sizeClass": "large",
+      "distinctiveFeature": "The fastest shark in the sea, a warm-blooded, deep-blue speedster that hunts tuna and swordfish.",
+      "description": "If sharks held a race, the shortfin mako would win. This deep-blue, metallic speedster is the fastest shark in the ocean, with burst speeds that may top 70 km/h, fast enough to run down tuna and swordfish, some of the quickest fish in the sea.\n\nEverything about a mako is built for speed: a stiff, crescent-shaped tail, a sharply pointed snout, and smooth skin that slips through the water. Like its cousin the great white, it is warm-blooded, keeping its muscles heated for extra power. Makos are famous leapers, rocketing several meters into the air and twisting as they go, especially when hooked by fishers.\n\nSadly, these ocean sprinters are in trouble. Huge numbers have been caught for their meat and fins, populations have crashed, and the shortfin mako is now listed as Endangered.",
+      "funFacts": [
+        "It is the fastest-swimming shark known, with burst speeds estimated at over 70 km/h (about 45 mph).",
+        "A hooked mako can leap roughly 6 meters (20 feet) straight out of the water, higher than a basketball hoop stacked twice over.",
+        "It keeps its swimming muscles several degrees warmer than the surrounding water, which acts like a warmed-up engine for extra power.",
+        "Tagged shortfin makos have crossed entire ocean basins, traveling tens of thousands of kilometers over their lives."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "longfin-mako",
+      "commonName": "Longfin Mako",
+      "scientificName": "Isurus paucus",
+      "order": "Lamniformes",
+      "family": "Lamnidae",
+      "maxLength_m": 4.3,
+      "typicalLength_m": 2.5,
+      "weight_kg": 170,
+      "lifespan_years": 20,
+      "diet": "Open-ocean bony fish and squid",
+      "habitat": "Open ocean, offshore and often at greater depths, in warm waters",
+      "distribution": "Patchily distributed in warm-temperate and tropical parts of the Atlantic, Pacific, and Indian Oceans, mostly far offshore",
+      "depthRange": "0-220 m",
+      "depthMax_m": 220,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 2,
+      "dangerNote": "Lives far out in the open ocean and is rarely encountered by people; there are no confirmed attacks on humans.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A mysterious, deep-water mako with huge wing-like fins and enormous dark eyes.",
+      "description": "Meet the shortfin mako's mysterious cousin. The longfin mako looks similar but has enormous, wing-like pectoral fins, nearly as long as its own head, plus big, dark eyes suited to dim, deep water. It is a shark that scientists still know surprisingly little about.\n\nLongfin makos live far offshore in warm oceans, often deeper and slower than their sprinting relatives. Those long fins probably help them glide smoothly and save energy while cruising the open sea in search of fish and squid. They grow more slender than shortfin makos and can reach over 4 meters long.\n\nBecause they are rarely seen and are often caught by accident in fishing gear, their numbers are hard to track, but researchers believe the species has declined sharply, which is why it is now listed as Endangered.",
+      "funFacts": [
+        "It is named for its long pectoral fins, which can be about as long as its whole head, unusually large for a mako.",
+        "It is one of the least-studied large sharks on Earth; even basic facts, like exactly how long it lives, are still a mystery.",
+        "Its unusually big, dark eyes suggest it hunts in low light, possibly diving into deep, dark water.",
+        "Like all mackerel sharks it is warm-bodied, but it seems to be a slower, more efficient cruiser than its speed-demon relative the shortfin mako."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "porbeagle",
+      "commonName": "Porbeagle",
+      "scientificName": "Lamna nasus",
+      "order": "Lamniformes",
+      "family": "Lamnidae",
+      "maxLength_m": 3.7,
+      "typicalLength_m": 2.5,
+      "weight_kg": 230,
+      "lifespan_years": 45,
+      "diet": "Bony fish such as mackerel, herring, and hake, plus squid",
+      "habitat": "Cold and cool-temperate open ocean and continental shelves",
+      "distribution": "Cold and temperate waters of the North Atlantic and, in a broad band, right around the Southern Hemisphere",
+      "depthRange": "0-1,360 m",
+      "depthMax_m": 1360,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Essentially harmless to people, with no confirmed fatal attacks despite its size and power.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A stocky, warm-blooded cold-water shark that has actually been seen playing.",
+      "description": "Don't let the funny name fool you, the porbeagle is a powerful, warm-blooded hunter of cold seas. Stocky and strong, with a pointed snout and a telltale white patch at the back of its dorsal fin, it thrives in chilly water where most big sharks can't hunt well.\n\nIts secret is a built-in heater. Like tuna and its great white relatives, the porbeagle uses special networks of blood vessels to keep its muscles, eyes, and even its stomach warmer than the frigid water, so it stays fast and sharp in the cold. That lets it chase mackerel and herring through the North Atlantic and the cool waters of the Southern Hemisphere.\n\nHere's the delightful part: the porbeagle may be one of the very few sharks seen playing. Scientists and divers have watched them roll and wrap themselves in kelp fronds and chase drifting objects, seemingly just for the fun of it.",
+      "funFacts": [
+        "Porbeagles have been observed apparently 'playing', rolling in kelp and chasing floating objects with no obvious link to hunting.",
+        "They are warm-blooded and can hold their body core well above the temperature of the icy water they swim in.",
+        "A close relative of the great white, the porbeagle can live around 45 years or more.",
+        "They are strong divers, recorded plunging to depths of more than 1,300 meters."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "salmon-shark",
+      "commonName": "Salmon Shark",
+      "scientificName": "Lamna ditropis",
+      "order": "Lamniformes",
+      "family": "Lamnidae",
+      "maxLength_m": 3,
+      "typicalLength_m": 2,
+      "weight_kg": 220,
+      "lifespan_years": 25,
+      "diet": "Pacific salmon, plus squid, herring, pollock, and other schooling fish",
+      "habitat": "Coastal and open subarctic-to-temperate waters of the North Pacific",
+      "distribution": "The North Pacific Ocean, from Japan and Russia across to Alaska and down to California and Baja",
+      "depthRange": "0-668 m",
+      "depthMax_m": 668,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 2,
+      "dangerNote": "Powerful but rarely crosses paths with swimmers; there are no confirmed fatal attacks on humans.",
+      "sizeClass": "large",
+      "distinctiveFeature": "One of the warmest-blooded fish alive, a great-white look-alike built for the icy North Pacific.",
+      "description": "The salmon shark is basically the great white's smaller, chunkier cousin from the cold North Pacific, so alike that people sometimes mix up young great whites and salmon sharks. Heavy-bodied and powerful, it is named for its favorite food: Pacific salmon, which it hunts in huge numbers as the fish gather to spawn.\n\nWhat makes this shark extraordinary is its internal furnace. Salmon sharks are among the most warm-bodied fish on the planet, able to keep their core temperature roughly 20 degrees C above the near-freezing water around them. That heated body lets them stay lightning-quick in seas that would slow almost any other shark to a crawl.\n\nThey gather by the thousands in places like Alaska's Prince William Sound, timing their arrival to the salmon runs. Strong, fast, and superbly insulated, they are perfectly built for life in the cold north.",
+      "funFacts": [
+        "It is one of the warmest-bodied fish known, holding its body up to about 20 degrees C warmer than the freezing water it swims in.",
+        "Males and females tend to live in different parts of the North Pacific, so far apart that the eastern side is mostly females and the western side mostly males.",
+        "It looks so much like a great white that the two are easily confused; both belong to the same family, Lamnidae.",
+        "Its warm muscles make it one of the fastest sharks in the sea, perfect for sprinting after speedy salmon."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "basking-shark",
+      "commonName": "Basking shark",
+      "scientificName": "Cetorhinus maximus",
+      "order": "Lamniformes",
+      "family": "Cetorhinidae",
+      "maxLength_m": 12,
+      "typicalLength_m": 7.5,
+      "weight_kg": 5000,
+      "lifespan_years": 50,
+      "diet": "Zooplankton — tiny drifting animals filtered from seawater.",
+      "habitat": "Coastal and open surface waters, often seen slowly cruising at the top of the sea.",
+      "distribution": "Worldwide in cool and warm-temperate seas of both hemispheres, often close to shore.",
+      "depthRange": "0-1,200 m",
+      "depthMax_m": 1200,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless to humans — it eats only tiny plankton and has no interest in people.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "The second-largest fish on Earth — a bus-sized filter feeder that swims with its mouth hanging wide open.",
+      "description": "The basking shark is the second-biggest fish in the entire ocean, beaten only by the whale shark. Picture a shark as long as a school bus cruising slowly at the surface with its enormous mouth gaping open — that's a basking shark feeding. It isn't hunting anything scary. It's straining tiny drifting animals called zooplankton out of the seawater, filtering an area the size of a swimming pool every hour.\n\nDespite its huge size and cavernous jaws lined with hundreds of tiny teeth, this gentle giant is completely harmless to people. It got its name because it looks like it's basking in the sun near the surface. In winter these sharks vanish from view, and for a long time nobody knew where they went.\n\nThen scientists attached satellite tags and discovered the truth: basking sharks don't hibernate at all. They travel thousands of miles and dive down into deep, dark water, only to reappear when the plankton blooms again in spring.",
+      "funFacts": [
+        "Its liver can make up a quarter of its entire body weight, and it's packed with oil that helps the shark float.",
+        "It can filter around 2,000 tonnes of seawater every hour through its huge gills to catch plankton.",
+        "Basking sharks can breach, launching their whole multi-tonne body clear out of the water like a great white.",
+        "They have hundreds of tiny hooked teeth that they don't even use for feeding — they filter with their gills instead."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "megamouth-shark",
+      "commonName": "Megamouth shark",
+      "scientificName": "Megachasma pelagios",
+      "order": "Lamniformes",
+      "family": "Megachasmidae",
+      "maxLength_m": 6,
+      "typicalLength_m": 4.5,
+      "weight_kg": 1200,
+      "lifespan_years": 100,
+      "diet": "Plankton, especially krill and jellyfish, filtered from deep water.",
+      "habitat": "Deep open ocean (the twilight zone), migrating up and down through the water each day.",
+      "distribution": "Scattered records worldwide in tropical and temperate oceans, most often around the Pacific — especially Japan and Taiwan.",
+      "depthRange": "0-1,000 m",
+      "depthMax_m": 1000,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "A harmless filter feeder that poses no threat to humans and is almost never encountered.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "A giant deep-sea filter feeder so elusive it stayed completely unknown to science until 1976.",
+      "description": "The megamouth is one of the greatest surprises in all of shark science. Nobody even knew it existed until 1976, when one got tangled in a ship's anchor near Hawaii. For an animal over five metres long to hide from every human on the planet until the 1970s tells you just how mysterious the deep ocean still is.\n\nIts name is perfect. It has a gigantic, rubbery mouth and a soft, blubbery head. Like the basking shark and whale shark, it's a filter feeder, gliding through the dark middle layers of the ocean and gulping tiny shrimp-like krill and jellyfish. Scientists suspect the inside of its mouth may even be pale or shiny to help lure glowing prey closer.\n\nFewer than a few hundred megamouths have ever been seen or recorded in history, so every single sighting is genuinely exciting news for marine biologists.",
+      "funFacts": [
+        "It was completely unknown to science until 1976 — one of the biggest animal discoveries of the entire 20th century.",
+        "It follows its food up and down each day, rising toward the surface at night and sinking hundreds of metres deep by day.",
+        "It's one of only three filter-feeding sharks on Earth, alongside the whale shark and the basking shark.",
+        "It's a slow, soft, weak swimmer built for gentle cruising, not chasing — very unusual for a mackerel shark."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "goblin-shark",
+      "commonName": "Goblin shark",
+      "scientificName": "Mitsukurina owstoni",
+      "order": "Lamniformes",
+      "family": "Mitsukurinidae",
+      "maxLength_m": 4,
+      "typicalLength_m": 3,
+      "weight_kg": 210,
+      "lifespan_years": 60,
+      "diet": "Deep-sea fish, squid, and crustaceans.",
+      "habitat": "Deep sea along continental slopes and underwater canyons, usually well below 100 m.",
+      "distribution": "Worldwide in deep water; most often found off Japan, but also recorded in the Atlantic, Indian, and Pacific Oceans.",
+      "depthRange": "40-1,300 m",
+      "depthMax_m": 1300,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to people — it lives far too deep to ever meet swimmers and has never hurt anyone.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A pink, deep-sea 'living fossil' with slingshot jaws that fire out to snatch prey.",
+      "description": "If you designed a shark to look like a creature from a fairy tale, you'd end up with the goblin shark. It has pinkish, almost see-through skin (that colour comes from blood vessels showing through), a long flat blade-like snout, and a jaw crammed with thin, nail-like teeth.\n\nIts most jaw-dropping trick is exactly that — its jaws. Normally they sit tucked neatly under the long snout. But when prey drifts close, the goblin shark shoots its whole jaw forward like a slingshot to grab it, then snaps it back in. It's one of the fastest bites known in any shark, over in a fraction of a second.\n\nGoblin sharks live deep down where sunlight never reaches, so people almost never see one alive. Scientists call it a living fossil because its family has been swimming through the deep for around 125 million years — since the age of the dinosaurs.",
+      "funFacts": [
+        "Its jaws can shoot out nearly to the tip of its own snout to catch prey — the most extreme 'slingshot' bite of any shark.",
+        "Its pink colour isn't skin pigment at all; it comes from blood vessels showing through its thin, semi-transparent skin.",
+        "Its family, the Mitsukurinidae, has existed for roughly 125 million years, making it a true living fossil.",
+        "It uses jelly-filled sensors in its long snout to detect the faint electric fields of hidden prey in total darkness."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "common-thresher-shark",
+      "commonName": "Common thresher shark",
+      "scientificName": "Alopias vulpinus",
+      "order": "Lamniformes",
+      "family": "Alopiidae",
+      "maxLength_m": 6,
+      "typicalLength_m": 4.5,
+      "weight_kg": 500,
+      "lifespan_years": 30,
+      "diet": "Schooling fish like mackerel, sardines, and anchovies, plus squid.",
+      "habitat": "Open ocean and coastal waters, from the surface down to a few hundred metres.",
+      "distribution": "Worldwide in temperate and tropical seas, both near coasts and far offshore.",
+      "depthRange": "0-550 m",
+      "depthMax_m": 550,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 1,
+      "dangerNote": "Shy and harmless to humans, with small teeth and no history of attacking people.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "A tail nearly as long as its body that it cracks like a bullwhip to stun whole schools of fish.",
+      "description": "Meet the shark with a superpower built right into its tail. The upper half of a common thresher's tail fin is almost as long as the rest of its body, and the shark uses this giant whip as a weapon. It charges into a school of fish, then snaps its tail overhead like a bullwhip — fast enough to stun or kill several fish at once — before circling back to eat them.\n\nThat mighty tail also makes threshers incredible athletes. They can rocket clean out of the water in full spinning leaps, called breaching, and they're among the fastest sharks in the sea. Under their skin they run a clever warm-body system that keeps their muscles hotter than the surrounding water.\n\nFor all that power, the common thresher is shy and completely harmless to people. Its eyes and teeth are small, and it wants nothing to do with humans. Sadly, its long tail also makes it a prized catch, which is why the species is now listed as Vulnerable.",
+      "funFacts": [
+        "Its tail can be as long as its whole body and is used to whip and stun fish before eating them.",
+        "One tail crack is powerful enough to knock out several fish at the same time.",
+        "Common threshers are warm-bodied, keeping their swimming muscles hotter than the sea so they can chase prey in cool water.",
+        "They can leap completely out of the ocean, sometimes spinning in mid-air before splashing down."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "bigeye-thresher-shark",
+      "commonName": "Bigeye thresher shark",
+      "scientificName": "Alopias superciliosus",
+      "order": "Lamniformes",
+      "family": "Alopiidae",
+      "maxLength_m": 4.9,
+      "typicalLength_m": 3.8,
+      "weight_kg": 360,
+      "lifespan_years": 22,
+      "diet": "Mid-water fish and squid.",
+      "habitat": "Open ocean, spending days in deep dark water and nights nearer the surface.",
+      "distribution": "Worldwide in tropical and temperate oceans, usually in deep offshore water.",
+      "depthRange": "0-950 m",
+      "depthMax_m": 950,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 1,
+      "dangerNote": "Not dangerous to people — it lives in deep, open water and avoids humans entirely.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Enormous upward-facing eyes for hunting in the deep gloom, paired with a whip-like thresher tail.",
+      "description": "The bigeye thresher is the common thresher's mysterious deep-water cousin, and one look at its face tells you where the name comes from. Its eyes are enormous — up to 10 centimetres across — and they point upward. Those giant eyes soak up the last scraps of light in the deep, dark ocean so the shark can spot prey silhouetted above it.\n\nLike all threshers, it carries that famous scythe-shaped tail nearly as long as its body, which it swings to herd and stun fish and squid. Deep grooves above its eyes give it a permanent 'frowning' look, and that's one of the easiest ways to tell it apart from other thresher sharks.\n\nBigeye threshers are champion divers. In a single day one can travel from near the surface down to around 500 metres and back again, chasing its food up and down through the water like a living elevator.",
+      "funFacts": [
+        "Its eyes can be up to 10 cm wide and face upward to catch faint light filtering down from above.",
+        "The eye sockets stretch onto the top of its head, giving it an unusually wide upward view for spotting prey.",
+        "It makes huge daily journeys, diving hundreds of metres deeper by day and rising toward the surface at night.",
+        "Its long upper tail can be as long as the rest of its body and is used to stun prey, just like other threshers."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "sand-tiger-shark",
+      "commonName": "Sand tiger shark (grey nurse)",
+      "scientificName": "Carcharias taurus",
+      "order": "Lamniformes",
+      "family": "Odontaspididae",
+      "maxLength_m": 3.2,
+      "typicalLength_m": 2.5,
+      "weight_kg": 160,
+      "lifespan_years": 35,
+      "diet": "Bony fish, small sharks, rays, squid, and crustaceans.",
+      "habitat": "Shallow coastal waters — sandy shorelines, rocky reefs, caves, and shipwrecks.",
+      "distribution": "Warm-temperate and subtropical coasts worldwide except the eastern Pacific, including the US East Coast, Australia, South Africa, and the Mediterranean.",
+      "depthRange": "0-190 m",
+      "depthMax_m": 190,
+      "conservationCode": "CR",
+      "conservationStatus": "Critically Endangered",
+      "dangerLevel": 2,
+      "dangerNote": "It looks fierce but is docile; unprovoked bites are extremely rare and it's a favorite of scuba divers.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A snaggle-toothed grin on one of the ocean's calmest hunters — and the only shark that gulps air to hover in place.",
+      "description": "Few sharks look scarier yet act calmer than the sand tiger. Its mouth never fully closes, so rows of long, thin, snaggly teeth are always on display, giving it a permanently fearsome grin. But this is one of the most laid-back sharks in the sea — slow, mellow, and not interested in people at all. That's exactly why divers adore it and why it stars in aquariums around the world.\n\nThe sand tiger has a trick no other shark is known to pull off: it gulps air at the surface and holds it in its stomach like a built-in scuba tank. That lets it hover perfectly still in the water, hanging motionless as it waits to ambush fish in the dark.\n\nIt has a dark secret before it's even born, too. Inside the mother, the biggest, strongest embryo eats its smaller brothers and sisters, so only one or two super-tough pups are born from each side of her body. This shark also collects names as it travels the globe: sand tiger in the US, grey nurse in Australia, and spotted ragged-tooth in South Africa.",
+      "funFacts": [
+        "It's the only shark known to gulp air at the surface and store it in its stomach to hover in place without swimming.",
+        "Its pups are cannibals before birth — the largest embryo eats its siblings inside the mother's womb.",
+        "Despite a mouthful of terrifying-looking teeth, it's gentle and has been involved in almost no unprovoked attacks on people.",
+        "It answers to three names in three places: sand tiger, grey nurse, and spotted ragged-tooth shark."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "crocodile-shark",
+      "commonName": "Crocodile shark",
+      "scientificName": "Pseudocarcharias kamoharai",
+      "order": "Lamniformes",
+      "family": "Pseudocarchariidae",
+      "maxLength_m": 1.2,
+      "typicalLength_m": 1,
+      "weight_kg": 6,
+      "lifespan_years": 20,
+      "diet": "Small deep-sea fish (like lanternfish), squid, and shrimp.",
+      "habitat": "Open ocean, deep by day and rising toward the surface at night.",
+      "distribution": "Scattered worldwide in tropical and warm-temperate open oceans, far from land.",
+      "depthRange": "0-590 m",
+      "depthMax_m": 590,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 2,
+      "dangerNote": "Harmless to swimmers because of its small size, though it snaps and bites fiercely if it's caught or handled.",
+      "sizeClass": "small",
+      "distinctiveFeature": "The smallest of the mackerel sharks, with huge owl-like eyes and a snapping, crocodile-style bite.",
+      "description": "Don't let the name fool you — the crocodile shark isn't related to crocodiles at all, and it's tiny, only about a metre long. It's actually the smallest of the mackerel sharks, the same powerful family that includes the great white. It earned its name from the way it snaps and thrashes its needle-sharp teeth when it's caught, just like a snapping crocodile.\n\nIts most striking feature is its eyes. They're huge, almost owl-like, because this little shark lives out in the open ocean in deep, dim water and climbs toward the surface at night to hunt small fish, squid, and shrimp. Big eyes soak up every last scrap of light down there.\n\nTo help it hover in the endless open sea, the crocodile shark carries an oversized, oil-filled liver that works like a built-in life jacket. People hardly ever see one alive, which keeps it one of the ocean's little-known oddballs.",
+      "funFacts": [
+        "It's the smallest of all the mackerel sharks, the same family that includes the great white shark.",
+        "It's named for the way it snaps its jaws like a crocodile when it's pulled from the water.",
+        "Its enormous eyes have no protective third eyelid (nictitating membrane), which is unusual for a shark.",
+        "It has a huge, oily liver that acts like a float, helping it hover in the open ocean without sinking."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "scalloped-hammerhead",
+      "commonName": "Scalloped hammerhead",
+      "scientificName": "Sphyrna lewini",
+      "order": "Carcharhiniformes",
+      "family": "Sphyrnidae",
+      "maxLength_m": 4.3,
+      "typicalLength_m": 2.5,
+      "weight_kg": 80,
+      "lifespan_years": 35,
+      "diet": "Bony fish, squid and octopus, rays, and smaller sharks",
+      "habitat": "Coastal and semi-oceanic waters over continental shelves, seamounts, and islands",
+      "distribution": "Warm-temperate and tropical seas worldwide",
+      "depthRange": "0-1000 m (usually 0-275 m)",
+      "depthMax_m": 1000,
+      "conservationCode": "CR",
+      "conservationStatus": "Critically Endangered",
+      "dangerLevel": 2,
+      "dangerNote": "Timid toward divers and rarely involved in bites; not considered dangerous to people despite its size.",
+      "sizeClass": "large",
+      "distinctiveFeature": "The wavy, notched front edge of its wide, sensor-packed hammer head.",
+      "description": "The scalloped hammerhead is named for the gentle wavy, scalloped curve along the front of its wide head, called a cephalofoil. That strange head isn't just for looks. It is packed with sensory organs and spreads the shark's electricity-detecting pores across a wider area, letting it sweep the seafloor like a living metal detector to find rays and fish hiding under the sand.\n\nThese sharks put on one of the ocean's greatest shows. By day, hundreds of them gather into shimmering schools around seamounts and islands like Cocos and the Galapagos, circling in slow, silvery tornadoes. When night falls the school breaks up and each shark heads off to hunt alone in the dark.\n\nSadly, scalloped hammerheads are now Critically Endangered. Their fins are prized for shark fin soup, and the very habit that makes them so amazing to watch, gathering in huge schools, also makes them easy for fishing fleets to catch in great numbers.",
+      "funFacts": [
+        "Newborns are born with their hammer folded softly backward so they slide out more easily, then the head stiffens soon after birth.",
+        "They can dive to around 1,000 m into cold, dark water to chase squid, then return to warm surface seas.",
+        "Their wide-set eyes give them almost 360-degree vertical vision, so they can watch above and below at the same time.",
+        "Some daytime schools around seamounts number in the hundreds, among the largest gatherings of any shark."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "great-hammerhead",
+      "commonName": "Great hammerhead",
+      "scientificName": "Sphyrna mokarran",
+      "order": "Carcharhiniformes",
+      "family": "Sphyrnidae",
+      "maxLength_m": 6.1,
+      "typicalLength_m": 3.5,
+      "weight_kg": 450,
+      "lifespan_years": 44,
+      "diet": "Stingrays and other rays, bony fish, crustaceans, and smaller sharks",
+      "habitat": "Coastal and offshore tropical waters, coral reefs, and continental shelves",
+      "distribution": "Circumtropical, in tropical and warm-temperate waters around the world",
+      "depthRange": "0-300 m",
+      "depthMax_m": 300,
+      "conservationCode": "CR",
+      "conservationStatus": "Critically Endangered",
+      "dangerLevel": 3,
+      "dangerNote": "Large and powerful enough to deserve respect, but bites on humans are extremely rare and none have been confirmed fatal.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "The largest hammerhead, with a nearly straight head edge and a towering, sail-like dorsal fin.",
+      "description": "The great hammerhead is the giant of the family, the largest hammerhead of all, reaching over 6 meters long. You can spot one by its nearly straight-edged head and its tall, curved first dorsal fin, which slices through the surface like a dark sail.\n\nIts favorite meal is stingrays, and it has a wild way of catching them. It uses the flat sides of its wide head like a hammer to pin a ray against the seafloor, then bites chunks out of it. Great hammerheads seem almost immune to stingray venom. Scientists have found dozens of barbed spines stuck in their mouths and jaws with no harm done.\n\nDespite its size, this shark almost never bothers people. It is now Critically Endangered, hit hard by the fin trade, and it is a surprisingly fragile giant. Great hammerheads are so sensitive to the stress of being caught that many die even when fishers try to release them.",
+      "funFacts": [
+        "It uses its wide head to pin stingrays to the seabed before biting them.",
+        "The heaviest ever recorded was a 580 kg (about 1,280 lb) pregnant female caught off Florida.",
+        "It often swims rolled onto its side, tilting up to 90 degrees, which is actually a more energy-saving way to cruise.",
+        "It can sense a ray buried under sand using tiny electricity-detecting pores called ampullae of Lorenzini."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "smooth-hammerhead",
+      "commonName": "Smooth hammerhead",
+      "scientificName": "Sphyrna zygaena",
+      "order": "Carcharhiniformes",
+      "family": "Sphyrnidae",
+      "maxLength_m": 4.2,
+      "typicalLength_m": 2.8,
+      "weight_kg": 130,
+      "lifespan_years": 21,
+      "diet": "Bony fish, stingrays, squid, and small sharks",
+      "habitat": "Coastal and semi-oceanic waters, from warm-temperate to tropical seas",
+      "distribution": "Temperate and tropical seas worldwide; the most cold-tolerant hammerhead, ranging to higher latitudes than any other",
+      "depthRange": "0-200 m",
+      "depthMax_m": 200,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Occasionally curious but very rarely encountered by swimmers; recorded bites are few and none fatal.",
+      "sizeClass": "large",
+      "distinctiveFeature": "The only hammerhead with a smoothly rounded, un-notched head, and a taste for cold water.",
+      "description": "The smooth hammerhead is the cool-water member of the family. While its cousins stick to warm tropical seas, this one happily swims into chilly temperate waters as far as Canada, southern Australia, and the tip of South America, making it the most widespread and cold-tolerant hammerhead.\n\nIts name comes from its head. Unlike the scalloped hammerhead, the front edge is smoothly rounded with no notch in the middle. In summer, thousands of them migrate toward the poles as the water warms, and young smooth hammerheads sometimes gather in enormous schools close to shore.\n\nListed as Vulnerable, it faces the same danger as the other hammerheads: heavy fishing for its fins and meat.",
+      "funFacts": [
+        "It is the only hammerhead comfortable in cool temperate seas, ranging farther from the equator than any relative.",
+        "Young smooth hammerheads can form schools of hundreds, sometimes thousands, near the coast.",
+        "The front of its head has no central notch, and that smooth curve is exactly how it earned its name.",
+        "It happily eats stingrays and can even hunt other, smaller sharks."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "bonnethead-shark",
+      "commonName": "Bonnethead",
+      "scientificName": "Sphyrna tiburo",
+      "order": "Carcharhiniformes",
+      "family": "Sphyrnidae",
+      "maxLength_m": 1.5,
+      "typicalLength_m": 0.9,
+      "weight_kg": 6,
+      "lifespan_years": 15,
+      "diet": "Crabs, shrimp, small fish, and mollusks, plus large amounts of seagrass",
+      "habitat": "Shallow bays, estuaries, and seagrass flats",
+      "distribution": "Warm coastal waters of the western Atlantic and eastern Pacific, along the Americas",
+      "depthRange": "0-80 m",
+      "depthMax_m": 80,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless; its small mouth and shy nature mean it has never been known to hurt a person.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "A shovel-shaped head and the only shark known to eat and actually digest plants.",
+      "description": "The bonnethead is the little oddball of the hammerhead family. Instead of a wide hammer, its head is a smooth, rounded shovel shape, a bit like a garden spade. It is also one of the smallest hammerheads, usually only about a meter long.\n\nHere is the real shocker: the bonnethead is the world's only known omnivorous shark. It gulps down crabs, shrimp, and small fish, but as much as half of what it eats can be seagrass, and its gut actually digests the plant and uses the nutrients, something scientists long believed no shark could do.\n\nBonnetheads have one more surprise. Females can sometimes produce babies with no male at all, a rare event called a virgin birth, or parthenogenesis, which was first discovered in this very species. Once common in shallow bays, bonnetheads are now Endangered after steep population drops.",
+      "funFacts": [
+        "It is the only shark known to be omnivorous, with up to half its diet being seagrass that it can actually digest.",
+        "It was the first shark ever documented to have a virgin birth, producing a pup with no father.",
+        "Males and females have differently shaped heads, which is very unusual among sharks.",
+        "It is so small and gentle that it has never been known to injure a person, making it a favorite in touch tanks."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "winghead-shark",
+      "commonName": "Winghead shark",
+      "scientificName": "Eusphyra blochii",
+      "order": "Carcharhiniformes",
+      "family": "Sphyrnidae",
+      "maxLength_m": 1.9,
+      "typicalLength_m": 1.3,
+      "weight_kg": 10,
+      "lifespan_years": 21,
+      "diet": "Small bony fish, squid, and crustaceans",
+      "habitat": "Shallow inshore waters along coasts and estuaries",
+      "distribution": "Indo-West Pacific, from the Persian Gulf to northern Australia and the Philippines",
+      "depthRange": "0-30 m",
+      "depthMax_m": 30,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless to humans, with a small mouth suited to little fish and squid.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "A head so wide it can span nearly half the length of the shark's whole body.",
+      "description": "If hammerheads look strange, the winghead shark looks downright alien. Its head is stretched into enormous wing-like blades that can span nearly half the length of its entire body, giving it the widest hammer of any shark on Earth.\n\nWhy such a giant head? Its nostrils run almost the full width of those wings, and its eyes and sensory organs are spread far apart. Scientists think this gives it an incredible ability to smell and track prey and to pick up the faint electric signals of hidden fish. It uses these super-senses to hunt small fish, squid, and crustaceans in shallow coastal water.\n\nThe winghead is the only hammerhead not placed in the group Sphyrna. It sits in its own genus, Eusphyra, and is thought to be one of the most ancient hammerhead lineages. This shy, harmless shark is now Endangered, largely because it lives in shallow waters where fishing nets are heaviest.",
+      "funFacts": [
+        "Its head can be almost half as wide as the shark is long, the widest head of any shark alive.",
+        "Its nostrils stretch nearly the whole width of its head, which may give it super-sensitive smell in stereo.",
+        "It is the only hammerhead placed in its own genus, Eusphyra, and is considered one of the most ancient hammerhead lineages.",
+        "It is completely harmless to people, with a small mouth built for catching little fish and squid."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "blacktip-reef-shark",
+      "commonName": "Blacktip reef shark",
+      "scientificName": "Carcharhinus melanopterus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 2,
+      "typicalLength_m": 1.6,
+      "weight_kg": 13.6,
+      "lifespan_years": 13,
+      "diet": "Small reef fish (like mullet and wrasses), plus octopus, squid, shrimp and crabs.",
+      "habitat": "Sunlit shallows over coral reef flats, sandy lagoons and the edges of mangroves, often in water barely deep enough to cover its body.",
+      "distribution": "Tropical Indo-Pacific, from the Red Sea and East Africa across to the central Pacific islands, including much of Southeast Asia and northern Australia.",
+      "depthRange": "0-75 m",
+      "depthMax_m": 75,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Shy and easily spooked; the rare bites happen only when someone wading in shallow water is mistaken for prey, and they are minor leg nips, not serious attacks.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "Every fin looks dipped in ink, with a bold black tip on the dorsal fin ringed by a bright white band.",
+      "description": "Picture snorkeling over a turquoise lagoon and spotting a sleek grey shark cruising the shallows with a jet-black dorsal fin slicing right out of the water. That is the blacktip reef shark, one of the most recognizable and most photographed sharks on the planet. It rarely grows past two meters, and it sticks so faithfully to its home patch of reef that scientists can recognize the same individuals returning year after year.\n\nThese sharks love warm, shallow water, sometimes swimming in barely knee-deep flats where their fins and backs break the surface. They are fast, nervous, and curious all at once, darting into coral crevices to flush out small fish, then vanishing the instant a diver moves too quickly.\n\nBlacktip reef sharks give birth to live pups in protected lagoon nurseries, where the babies grow up hidden among the corals until they are big enough to patrol the open reef. Sadly, because they live so close to shore, they are heavily fished, which is why they are now listed as Vulnerable.",
+      "funFacts": [
+        "They often swim in water so shallow that their dorsal fins and backs poke right out into the air.",
+        "They have strong 'homing' instincts, returning to the exact same stretch of reef for years, so researchers can identify familiar individuals.",
+        "Mothers give birth to live, fully-formed pups (usually 2-4) in shallow lagoon nurseries, not eggs.",
+        "They are among the most timid reef sharks, usually fleeing from snorkelers rather than approaching them."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "whitetip-reef-shark",
+      "commonName": "Whitetip reef shark",
+      "scientificName": "Triaenodon obesus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 1.7,
+      "typicalLength_m": 1.4,
+      "weight_kg": 18,
+      "lifespan_years": 25,
+      "diet": "Bony reef fish, plus octopus, spiny lobsters and crabs pried out of cracks in the coral.",
+      "habitat": "Coral reefs with plenty of caves, ledges and overhangs, where it spends the day resting and the night hunting.",
+      "distribution": "Widespread across the tropical Indo-Pacific, from the Red Sea and East Africa to the coast of Central America, including the Great Barrier Reef and Hawaii.",
+      "depthRange": "1-330 m",
+      "depthMax_m": 330,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Calm and non-aggressive toward divers; bites are very rare and usually happen only if a shark is grabbed or a spearfisher's catch is nearby.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "A slim, tube-shaped body with unmistakable snow-white tips on its dorsal fin and upper tail.",
+      "description": "The whitetip reef shark breaks one of the biggest 'rules' people think all sharks follow: it does not have to keep swimming to breathe. It can lie completely still on the sandy floor of a cave, pumping water over its gills, and by day you will often find several of them stacked together like lazy roommates in the same coral cavern.\n\nWhen night falls, everything changes. The whitetip becomes a slinky nighttime hunter, using its slender, flexible body to wriggle deep into cracks and holes in the reef where fish are hiding. Sometimes a whole gang works the same coral head at once, jamming into every crevice until dinner has nowhere to run.\n\nWith a lifespan of around 25 years, it is one of the longer-lived reef sharks, and it is remarkably loyal to home, often using the same caves for years at a time. Like most reef sharks, its numbers have dropped from overfishing, earning it a Vulnerable listing.",
+      "funFacts": [
+        "It can stop swimming and rest motionless on the seabed for hours, actively pumping water over its gills instead of relying on movement to breathe.",
+        "It is mainly a night hunter, squeezing its slender body into coral crevices to corner fish that are asleep.",
+        "Several whitetips will often pile together in the same cave during the day, sometimes lying right on top of one another.",
+        "It can go many days between meals thanks to a slow, energy-efficient lifestyle."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "grey-reef-shark",
+      "commonName": "Grey reef shark",
+      "scientificName": "Carcharhinus amblyrhynchos",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 2.5,
+      "typicalLength_m": 1.8,
+      "weight_kg": 33.7,
+      "lifespan_years": 25,
+      "diet": "Reef fish, squid and octopus, and crustaceans such as crabs and shrimp.",
+      "habitat": "Clear-water coral reefs, especially drop-offs, channels and the ocean-facing edges of atolls where currents run strong.",
+      "distribution": "Tropical Indo-Pacific, from the Red Sea and East Africa to the islands of the central Pacific, including the Great Barrier Reef.",
+      "depthRange": "0-280 m",
+      "depthMax_m": 280,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 3,
+      "dangerNote": "Bold and territorial; it gives a clear warning 'threat display' if a diver crowds it, and will bite if that warning is ignored, though serious injuries are uncommon and fatalities are not on record.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "The reef's bouncer, famous for a hunched, fin-drooping warning dance it performs before it ever bites.",
+      "description": "The grey reef shark is the confident, streamlined patrol officer of the Indo-Pacific reef. It loves fast-moving water along drop-offs and channels, hanging in the current where the fishing is good, and it is one of the boldest reef sharks a diver is likely to meet.\n\nWhat makes it truly famous is its 'threat display.' If a grey reef shark feels cornered or challenged, it will arch its back, point its pectoral fins straight down, lift its snout, and swim in an exaggerated, swaggering zig-zag. It is basically a shark saying 'back off' in body language, and it is one of the clearest warnings in the ocean. Divers who read the signal and give it space almost never get bitten.\n\nThese sharks are surprisingly social, gathering in groups of dozens by day, and they have superb senses, able to smell a single drop of fish scent from far across the reef. Once common, they have declined sharply from fishing pressure and are now listed as Endangered.",
+      "funFacts": [
+        "It performs a ritual 'threat display', arching its back and pointing its fins down to warn intruders before it will bite.",
+        "It is highly social, sometimes forming daytime groups of dozens of sharks over the same patch of reef.",
+        "It has an extraordinary sense of smell and can detect prey scents at concentrations of about one part in ten billion.",
+        "Its threat display was one of the first pieces of shark 'body language' ever scientifically documented, back in the 1960s."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "caribbean-reef-shark",
+      "commonName": "Caribbean reef shark",
+      "scientificName": "Carcharhinus perezi",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 2.95,
+      "typicalLength_m": 2,
+      "weight_kg": 70,
+      "lifespan_years": 20,
+      "diet": "A wide range of reef fish, plus stingrays, squid and octopus.",
+      "habitat": "Coral reefs and drop-offs in warm, clear water, from shallow gardens down along the reef wall, sometimes resting inside caves.",
+      "distribution": "Western Atlantic, from Florida and the Gulf of Mexico through the Caribbean Sea to southern Brazil.",
+      "depthRange": "0-378 m",
+      "depthMax_m": 378,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 3,
+      "dangerNote": "Generally calm around divers, but it is a large, powerful shark that can become excitable near baited feeding dives, so it is treated with respect; unprovoked bites on people are rare.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "The classic robust shark of Caribbean reefs, and one of the famous 'sleeping sharks' that rest inside undersea caves.",
+      "description": "If you have ever seen a nature documentary set on a Caribbean reef, the sturdy grey shark gliding past the coral was almost certainly this one. The Caribbean reef shark is the most commonly encountered reef shark in the western Atlantic, and a favorite of divers throughout the region.\n\nThis species helped overturn an old belief that requiem sharks must swim constantly to survive. In certain caves near Mexico, explorers found Caribbean reef sharks lying almost motionless on the cave floor, the legendary 'sleeping sharks,' resting in the mineral-rich water while their gills kept working. They are not truly asleep, but they are unusually still for such an active shark.\n\nLike all sharks, it hunts using tiny jelly-filled pores on its snout called ampullae of Lorenzini, which sense the faint electricity given off by hidden prey. Today the Caribbean reef shark is worth far more alive than dead, drawing dive tourists from around the world, yet overfishing has still pushed it onto the Endangered list.",
+      "funFacts": [
+        "It is one of the famous 'sleeping sharks', found resting on the floors of undersea caves off Mexico despite being an active swimmer.",
+        "It is the most frequently seen reef shark across the Caribbean and a cornerstone of the region's dive tourism.",
+        "Studies show a single living reef shark can be worth far more to a local economy through tourism than it ever would be if caught and sold.",
+        "It hunts partly by 'feeling' the electric fields of hidden prey using jelly-filled sensors on its snout called ampullae of Lorenzini."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "silvertip-shark",
+      "commonName": "Silvertip shark",
+      "scientificName": "Carcharhinus albimarginatus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3,
+      "typicalLength_m": 2,
+      "weight_kg": 100,
+      "lifespan_years": 20,
+      "diet": "Mid-water and reef bony fish, plus eagle rays, smaller sharks, squid and octopus.",
+      "habitat": "Steep reef drop-offs and the deep flanks of offshore islands and seamounts, often ranging deeper than most reef sharks.",
+      "distribution": "Scattered across the tropical Indo-Pacific, from the Red Sea and East Africa to the islands of the central Pacific and the coast of Central America.",
+      "depthRange": "0-800 m",
+      "depthMax_m": 800,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 3,
+      "dangerNote": "Bold, curious and unafraid, it will approach divers closely and dominates food, so it is considered potentially dangerous and treated cautiously, though actual bites are uncommon.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Every single fin is outlined in gleaming silvery-white, like chrome trim on a car.",
+      "description": "The silvertip shark looks like it was custom-detailed: a powerful, muscular body with brilliant white edges tracing the rim of every fin, flashing like polished metal as it turns in the sunlight. It is one of the most striking of all the reef sharks, and one of the most self-assured.\n\nSilvertips are the bosses of the reef. When several shark species gather around food, the silvertip usually pushes the others, even the feisty grey reef sharks, out of the way. They are famously bold and curious, often swimming right up to divers to investigate, and adults frequently carry battle scars from run-ins with their own kind.\n\nUnlike many reef sharks that stay in the shallows, silvertips will dive down steep reef walls to great depths, sometimes hundreds of meters below the surface. They grow slowly and have only small litters every couple of years, which makes them easy to overfish, and they are now listed as Vulnerable.",
+      "funFacts": [
+        "Bright white edges outline all of its fins, which is exactly how it got the name 'silvertip'.",
+        "It sits near the top of the reef shark pecking order and will shove other sharks, including grey reef sharks, away from food.",
+        "It is famously bold and curious, often approaching and circling divers rather than fleeing.",
+        "It ranges far deeper than most reef sharks, diving down reef walls to around 800 meters."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "galapagos-shark",
+      "commonName": "Galapagos shark",
+      "scientificName": "Carcharhinus galapagensis",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3.7,
+      "typicalLength_m": 3,
+      "weight_kg": 120,
+      "lifespan_years": 24,
+      "diet": "Bottom-dwelling fish and eels, squid and octopus; larger adults also take other sharks, and near island colonies they eat marine iguanas and sea lion pups.",
+      "habitat": "Clear water around remote oceanic islands and seamounts, cruising over rocky reefs and along steep drop-offs.",
+      "distribution": "Circumtropical, but found almost entirely around isolated oceanic islands worldwide, including the Galapagos, Hawaii, and other far-flung archipelagos.",
+      "depthRange": "0-286 m",
+      "depthMax_m": 286,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 5,
+      "dangerNote": "A large, bold, inquisitive shark considered potentially dangerous; it will investigate swimmers closely and is on record for a small number of bites, including one confirmed fatal attack (in the US Virgin Islands), though such encounters are extremely uncommon.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A sleek island-hopper so similar to its cousins that scientists sometimes count its backbones to tell it apart.",
+      "description": "The Galapagos shark is a large, elegant traveler of the open ocean's loneliest outposts. Rather than lining tropical coastlines, it gathers around remote volcanic islands and seamounts scattered across the world's oceans, often appearing in curious, confident groups in the crystal-clear water.\n\nIt is a bit of an identity puzzle. The Galapagos shark looks almost identical to the dusky shark and the grey reef shark, and scientists sometimes have to count the vertebrae in its backbone to be sure which species they are looking at. Around island colonies it is a resourceful hunter, and young Galapagos sharks patrolling the shallows will even snap at marine iguanas and unlucky sea lion pups.\n\nBold and inquisitive, it has a reputation for swimming right up to investigate divers and boats. Because so many of its island homes are protected and remote, it remains more numerous than most of its reef cousins, and it is currently listed as Least Concern, a rare bright spot among the reef sharks.",
+      "funFacts": [
+        "It looks so much like the dusky and grey reef sharks that experts sometimes count the bones in its spine to identify it for certain.",
+        "It lives almost exclusively around isolated oceanic islands and undersea mountains, not along regular coastlines.",
+        "Near island colonies it will hunt marine iguanas and sea lion pups in the shallows.",
+        "It is one of the few reef-associated sharks still listed as Least Concern, largely because many of its island homes are remote and protected."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "tiger-shark",
+      "commonName": "Tiger shark",
+      "scientificName": "Galeocerdo cuvier",
+      "order": "Carcharhiniformes",
+      "family": "Galeocerdidae",
+      "maxLength_m": 5.5,
+      "typicalLength_m": 4,
+      "weight_kg": 600,
+      "lifespan_years": 40,
+      "diet": "Astonishingly varied: sea turtles, rays, bony fish, seabirds, sea snakes, dolphins, smaller sharks, squid and carrion.",
+      "habitat": "Coastal and open tropical to warm-temperate seas, from shallow reefs and lagoons to the open ocean.",
+      "distribution": "Worldwide in tropical and warm-temperate waters, including the Caribbean, Hawaii, northern Australia and the Indo-Pacific.",
+      "depthRange": "0-350 m",
+      "depthMax_m": 350,
+      "conservationCode": "NT",
+      "conservationStatus": "Near Threatened",
+      "dangerLevel": 5,
+      "dangerNote": "One of the few sharks responsible for fatal attacks on humans, so it's treated with great respect.",
+      "sizeClass": "giant",
+      "distinctiveFeature": "Serrated, can-opener teeth and an appetite for almost anything.",
+      "description": "The tiger shark is one of the ocean's true giants, growing longer than a family car and cruising warm seas all around the world. Young ones wear dark vertical stripes and blotches down their sides, like a tiger's coat, which slowly fade to plain grey as they grow up.\n\nIts nickname is the \"garbage can of the sea,\" because it will eat almost anything. Its curved, deeply notched, saw-edged teeth are the same shape top and bottom and can slice straight through a sea turtle's shell. Scientists have pulled license plates, tires and other junk out of tiger shark stomachs.\n\nMostly a night hunter, it slips into shallow reefs and lagoons after dark. Females give birth to live pups in huge litters, and the tiger shark is second only to the great white in recorded bites on people, so swimmers give it plenty of space.",
+      "funFacts": [
+        "Its teeth are curved and saw-edged, built to cut through the tough shells of sea turtles.",
+        "Tiger shark stomachs have contained license plates, tires and even parts of a chicken coop.",
+        "Babies are born with bold tiger stripes for camouflage that fade as they grow.",
+        "A single female can carry a litter of 30 to 80 pups, one of the biggest broods of any shark."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "bull-shark",
+      "commonName": "Bull shark",
+      "scientificName": "Carcharhinus leucas",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3.5,
+      "typicalLength_m": 2.4,
+      "weight_kg": 130,
+      "lifespan_years": 24,
+      "diet": "Bony fish, rays, other sharks, turtles, seabirds, dolphins and occasionally land animals that enter the water.",
+      "habitat": "Warm coastal shallows, estuaries, river mouths and even freshwater rivers and lakes.",
+      "distribution": "Worldwide along tropical and subtropical coasts, and far up rivers such as the Amazon, Mississippi, Zambezi and Ganges.",
+      "depthRange": "0-150 m",
+      "depthMax_m": 150,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 5,
+      "dangerNote": "Often ranked among the three sharks most likely to bite humans because it shares warm, shallow water with swimmers.",
+      "sizeClass": "large",
+      "distinctiveFeature": "The shark that swims up rivers into fresh water.",
+      "description": "The bull shark is a stocky, muscular predator with a short, blunt snout and a fierce reputation, but its real superpower is where it can live. It's one of the only sharks in the world that can swim straight out of the salty ocean and into fresh water.\n\nSpecial kidneys and glands let it recycle salt, so bull sharks have turned up thousands of kilometres up the Amazon River, far up the Mississippi, and even in golf-course lakes in Australia. Rivers and estuaries make safe nurseries where pups can grow up away from bigger ocean sharks.\n\nCompact and powerful, bull sharks hunt in murky shallow water close to shore, the same places people like to swim. They aren't monsters, just bold and curious, but their strength and habitat make them one of the sharks people treat most carefully.",
+      "funFacts": [
+        "Bull sharks can live in fresh water and have been recorded around 4,000 km up the Amazon River.",
+        "Special kidneys and glands let them recycle salt so they can cross between sea and river.",
+        "Pound for pound, they have one of the strongest bite forces ever measured in a shark.",
+        "Baby bull sharks grow up in rivers and estuaries, hiding from larger ocean predators."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "oceanic-whitetip-shark",
+      "commonName": "Oceanic whitetip shark",
+      "scientificName": "Carcharhinus longimanus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3.5,
+      "typicalLength_m": 2,
+      "weight_kg": 85,
+      "lifespan_years": 19,
+      "diet": "Open-ocean fish like tuna and mackerel, squid, and occasionally seabirds, turtles and carrion.",
+      "habitat": "The open ocean, far from land, near the warm sunlit surface.",
+      "distribution": "Worldwide in tropical and subtropical open oceans, usually offshore in deep water.",
+      "depthRange": "0-230 m",
+      "depthMax_m": 230,
+      "conservationCode": "CR",
+      "conservationStatus": "Critically Endangered",
+      "dangerLevel": 5,
+      "dangerNote": "Bold and persistent in the open ocean, with a high proportion of fatal attacks on shipwreck and air-disaster survivors, though beach encounters are very rare.",
+      "sizeClass": "large",
+      "distinctiveFeature": "White-dipped, paddle-shaped fins ruling the open ocean.",
+      "description": "The oceanic whitetip is the shark of the wide blue nowhere, roaming the sunlit surface of tropical seas far from any coast. You can spot it instantly by its huge, rounded, paddle-shaped fins, each one splashed with white as if dipped in paint.\n\nOut in the open ocean, meals are few and far between, so this shark is famously bold and persistent. It will investigate anything, trail ships and pods of pilot whales, and it often travels with little striped pilotfish alongside. The explorer Jacques Cousteau called it \"the most dangerous of all sharks\" because of its fearless curiosity.\n\nOnce thought to be one of the most abundant large animals on the entire planet, the oceanic whitetip has crashed dramatically because of the fin trade and is now Critically Endangered, a heartbreaking fall for such a magnificent ocean wanderer.",
+      "funFacts": [
+        "Its huge white-tipped, rounded fins let it glide slowly and save energy while patrolling the open sea.",
+        "It was once thought to be among the most numerous large animals on Earth, and is now Critically Endangered.",
+        "Oceanic whitetips often travel with pilotfish and follow pods of pilot whales, possibly to find food.",
+        "In the open-ocean food desert they can slow their bodies down to survive long stretches without a meal."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "blue-shark",
+      "commonName": "Blue shark",
+      "scientificName": "Prionace glauca",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3.8,
+      "typicalLength_m": 2,
+      "weight_kg": 90,
+      "lifespan_years": 20,
+      "diet": "Mostly squid and small schooling fish, with occasional seabirds and carrion.",
+      "habitat": "Open ocean near the surface, in cool-temperate to tropical waters.",
+      "distribution": "Worldwide and highly migratory, one of the most wide-ranging sharks on Earth.",
+      "depthRange": "0-350 m",
+      "depthMax_m": 350,
+      "conservationCode": "NT",
+      "conservationStatus": "Near Threatened",
+      "dangerLevel": 3,
+      "dangerNote": "Generally calm and curious, with only a handful of bites on humans ever recorded.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Slender, brilliant-blue ocean voyager that crosses whole seas.",
+      "description": "Slim, sleek and dressed in deep indigo-blue on top fading to snow-white below, the blue shark is often called the most beautiful of the open-ocean sharks. Long, wing-like pectoral fins and a pointed snout make it look perfectly built for gliding.\n\nThis is the great traveler of the shark world. A single blue shark can cross an entire ocean, riding currents in enormous loops between continents while it follows squid and cool water. Some tagged sharks have journeyed many thousands of kilometres.\n\nBlue sharks hunt near the surface, especially at night, and females grow skin more than twice as thick as males' to survive rough courtship. Gentle as they seem, they are the most heavily fished shark on the planet, with tens of millions caught each year, which is why they need our protection.",
+      "funFacts": [
+        "Blue sharks are champion travelers, tracked crossing whole ocean basins thousands of kilometres wide.",
+        "Females have skin more than twice as thick as males' to withstand courtship bites.",
+        "They are thought to be the most heavily caught shark in the world.",
+        "A female can store sperm for months and give birth to litters of more than 100 pups."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "lemon-shark",
+      "commonName": "Lemon shark",
+      "scientificName": "Negaprion brevirostris",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3.4,
+      "typicalLength_m": 2.7,
+      "weight_kg": 90,
+      "lifespan_years": 27,
+      "diet": "Bony fish, rays, crustaceans, and occasionally smaller sharks and seabirds.",
+      "habitat": "Warm shallow coasts, mangroves, reefs, bays and river mouths over sandy bottoms.",
+      "distribution": "Western and eastern Atlantic (US to Brazil, West Africa) and the eastern Pacific from Baja to Ecuador.",
+      "depthRange": "0-90 m",
+      "depthMax_m": 90,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Docile and rarely aggressive; the few recorded bites caused no deaths.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Yellow, sandy-camouflaged shark that can rest on the seafloor.",
+      "description": "The lemon shark gets its name from its yellowish-brown skin, which blends beautifully with the sunlit sandy flats and mangroves where it lives. It has a blunt snout and two dorsal fins that are almost exactly the same size, a handy way to recognize it.\n\nBecause lemon sharks thrive in shallow, warm water and do well in research labs, they are one of the best-understood sharks in the world. Scientists have learned that they can lie still on the bottom and pump water over their gills to breathe, that they have social lives, and that mothers return to the very mangrove where they were born to have their own pups.\n\nNewborn lemon sharks spend their first years hiding among tangled mangrove roots, safe from bigger predators. Calm and rarely a threat to people, they are gentle stars of shark science.",
+      "funFacts": [
+        "Lemon sharks can rest on the seafloor and pump water over their gills, while many sharks must keep swimming to breathe.",
+        "Mothers return to the exact nursery where they were born to give birth to their own pups.",
+        "Their eyes are tuned to the yellow-green light of coastal water, matching their yellow camouflage.",
+        "Baby lemon sharks form social groups and can even learn by watching each other."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "silky-shark",
+      "commonName": "Silky shark",
+      "scientificName": "Carcharhinus falciformis",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3.5,
+      "typicalLength_m": 2.2,
+      "weight_kg": 90,
+      "lifespan_years": 23,
+      "diet": "Tuna and other bony fish, squid, and pelagic crabs.",
+      "habitat": "Open ocean and the edges of continental shelves, often near floating objects and tuna schools.",
+      "distribution": "Worldwide in tropical seas, one of the most common open-ocean sharks.",
+      "depthRange": "0-500 m",
+      "depthMax_m": 500,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 3,
+      "dangerNote": "Curious and bold near divers and capable of biting, but serious incidents are rare.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Smooth-skinned tuna-tracker of the open ocean.",
+      "description": "The silky shark is named for its smooth, almost silky-feeling skin, thanks to tiny, tightly packed skin-teeth called denticles. Slender and streamlined with long, curved fins and big eyes, it's an elegant hunter of warm open seas.\n\nIt loves to gather around floating logs, debris and schools of tuna, which makes it one of the most commonly seen open-ocean sharks, but sadly also puts it right in the path of tuna fishing gear. Curious and confident, it will often glide right up to investigate divers. It can even pick up the low-frequency sounds of struggling fish from far away.\n\nBecause so many are caught as tuna bycatch and for the fin trade, the silky shark is now Vulnerable and one of the most heavily traded sharks in the world.",
+      "funFacts": [
+        "It is named for its unusually smooth skin, caused by tiny, tightly packed skin-teeth.",
+        "Silky sharks gather around floating logs and debris and even follow tuna schools in the open ocean.",
+        "They can detect the low-frequency sounds of struggling fish from long distances.",
+        "They are one of the most common sharks in the global fin trade."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "blacktip-shark",
+      "commonName": "Blacktip shark",
+      "scientificName": "Carcharhinus limbatus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 2.8,
+      "typicalLength_m": 1.5,
+      "weight_kg": 45,
+      "lifespan_years": 15,
+      "diet": "Small schooling fish like sardines, herring and mullet, plus rays and squid.",
+      "habitat": "Warm coastal shallows, nearshore waters, bays and estuaries.",
+      "distribution": "Worldwide in tropical and subtropical coastal waters, including large winter migrations off Florida.",
+      "depthRange": "0-100 m",
+      "depthMax_m": 100,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 3,
+      "dangerNote": "Behind many minor bites in shallow surf, usually from mistaken identity, but fatalities are extremely rare.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "Silvery speedster that spins out of the water to feed.",
+      "description": "Fast, silvery and streamlined, the blacktip shark is easy to recognize by the neat black dips on the tips of its fins. It's a coastal shark of warm, shallow water, built for chasing quick schools of fish.\n\nIt's famous for its acrobatics: when a blacktip rockets up through a tightly packed ball of sardines, its speed can launch it clear out of the water, spinning as it goes. Every winter, tens of thousands of them migrate along Florida's coast in one of the greatest shark gatherings you can see from shore.\n\nBlacktips are behind many minor bites in murky surf, usually a case of mistaken identity when a hand or foot looks like a small fish, but serious injuries are rare. One captive female even made history by producing a pup with no father at all.",
+      "funFacts": [
+        "Blacktip sharks leap out of the water and spin while chasing fast-moving fish schools.",
+        "Each winter, huge migrations of thousands stream along the Florida coast, sometimes visible from the beach.",
+        "A captive blacktip once had a pup with no father, a rare virgin birth confirmed by DNA.",
+        "Most blacktip bites happen in cloudy surf when the shark mistakes a hand or foot for a small fish."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "spinner-shark",
+      "commonName": "Spinner shark",
+      "scientificName": "Carcharhinus brevipinna",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 3,
+      "typicalLength_m": 2,
+      "weight_kg": 56,
+      "lifespan_years": 18,
+      "diet": "Small schooling fish like sardines, herring and anchovies, plus small tuna, stingrays and squid.",
+      "habitat": "Warm coastal and offshore waters over continental shelves.",
+      "distribution": "Scattered worldwide in tropical and warm-temperate seas, including the Gulf of Mexico, Mediterranean and Indo-Pacific.",
+      "depthRange": "0-100 m",
+      "depthMax_m": 100,
+      "conservationCode": "VU",
+      "conservationStatus": "Vulnerable",
+      "dangerLevel": 2,
+      "dangerNote": "Not considered dangerous, though it can bite during feeding frenzies; no fatalities are on record.",
+      "sizeClass": "large",
+      "distinctiveFeature": "Leaps and spins up to three times in mid-air.",
+      "description": "The spinner shark is the acrobat of the shark world. When it feeds, it charges straight up through a school of fish with its mouth wide open, snapping in every direction, and the sheer momentum flings it right out of the water, spinning up to three full times before it splashes back down.\n\nIt looks so much like the blacktip shark that even experts can mix them up. The giveaway is the anal fin, the small fin near the tail: on a spinner it's usually black-tipped, while a blacktip's is plain. Spinners are fast, slender coastal sharks that travel in big groups.\n\nThey're rarely a danger to people, though they can bite during a wild feeding frenzy. Like many coastal sharks, they've been overfished and are now Vulnerable.",
+      "funFacts": [
+        "Spinner sharks can spin up to three full rotations in the air as they burst out of the water while feeding.",
+        "They spiral upward through fish schools with their mouths open, snapping as they rise.",
+        "They look almost identical to blacktip sharks, and a black-tipped anal fin is the clue that it's a spinner.",
+        "That spinning charge lets them snap up several fish in a single upward dash through a school."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "dusky-shark",
+      "commonName": "Dusky shark",
+      "scientificName": "Carcharhinus obscurus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 4.2,
+      "typicalLength_m": 3.2,
+      "weight_kg": 180,
+      "lifespan_years": 45,
+      "diet": "Bony fish, other sharks and rays, cephalopods, and occasionally marine mammals and carrion.",
+      "habitat": "Coastal and offshore waters over continental shelves, highly migratory.",
+      "distribution": "Worldwide in warm-temperate and tropical seas, in scattered populations.",
+      "depthRange": "0-400 m",
+      "depthMax_m": 400,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 3,
+      "dangerNote": "Large and powerful enough to be dangerous, but it lives mostly offshore and rarely meets swimmers.",
+      "sizeClass": "large",
+      "distinctiveFeature": "A slow-living giant that takes about 20 years to grow up.",
+      "description": "The dusky shark is a big, sleek, bronze-grey member of the requiem shark family, one of the largest of them all. It splits its life between the coast and the open sea, making long seasonal journeys as it follows warm water.\n\nWhat makes the dusky shark remarkable is how slowly it lives. It doesn't have its first pups until it's around 20 years old and can live 40 to 50 years. That patient, slow-motion life makes it wonderfully long-lived, but also extremely slow to recover when too many are caught, which is why it is now Endangered.\n\nBehind its calm looks are powerful jaws with one of the strongest bite forces ever measured in a shark. Luckily for swimmers, the dusky prefers deeper, offshore water and rarely crosses paths with people.",
+      "funFacts": [
+        "Dusky sharks are among the slowest-growing sharks, not having their first pups until around 20 years old.",
+        "They can live 40 to 50 years, but that slow life makes them very easy to overfish and slow to recover.",
+        "Scientists have measured one of the strongest bite forces of any shark in large duskies.",
+        "They make long seasonal migrations, heading toward the poles in summer and back toward the equator in winter."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "sandbar-shark",
+      "commonName": "Sandbar shark",
+      "scientificName": "Carcharhinus plumbeus",
+      "order": "Carcharhiniformes",
+      "family": "Carcharhinidae",
+      "maxLength_m": 2.5,
+      "typicalLength_m": 2,
+      "weight_kg": 65,
+      "lifespan_years": 35,
+      "diet": "Bottom-dwelling fish, rays, crustaceans, cephalopods and small sharks.",
+      "habitat": "Coastal bays, estuaries and river mouths over sandy and muddy bottoms.",
+      "distribution": "Worldwide in warm-temperate and tropical coastal waters, with a major nursery in Chesapeake Bay.",
+      "depthRange": "0-280 m",
+      "depthMax_m": 280,
+      "conservationCode": "EN",
+      "conservationStatus": "Endangered",
+      "dangerLevel": 2,
+      "dangerNote": "Big but shy and bottom-loving; it's considered one of the safer large sharks around people.",
+      "sizeClass": "medium",
+      "distinctiveFeature": "That giant, sail-like first dorsal fin.",
+      "description": "The sandbar shark is a sturdy, brown-grey shark you can spot instantly by its enormous, tall triangular first dorsal fin, one of the biggest fins in proportion to the body of any shark. It's a classic coastal shark of sandy bays and river mouths.\n\nEven though it's one of the largest coastal sharks, it's shy and loves to cruise near the bottom. Chesapeake Bay is one of the most important sandbar shark nurseries on Earth: mothers return to the same bays to give birth, and the youngsters spend years growing up there. Because sandbars are hardy and calm, they are among the most common big sharks in public aquariums.\n\nSadly, that magnificent tall fin also made the sandbar a prime target of the shark fin trade. Combined with its slow growth, that has pushed the species to Endangered.",
+      "funFacts": [
+        "Its first dorsal fin is one of the tallest, relative to body size, of any shark.",
+        "Chesapeake Bay is one of the most important nursery grounds on Earth for baby sandbar sharks.",
+        "They are one of the most common large sharks kept in public aquariums because they're hardy and calm.",
+        "Females return to the same coastal nurseries where they grew up to give birth to their own pups."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "small-spotted-catshark",
+      "commonName": "Small-spotted catshark",
+      "scientificName": "Scyliorhinus canicula",
+      "order": "Carcharhiniformes",
+      "family": "Scyliorhinidae",
+      "maxLength_m": 1,
+      "typicalLength_m": 0.7,
+      "weight_kg": 2,
+      "lifespan_years": 12,
+      "diet": "Crabs, shrimp, hermit crabs, marine worms, mollusks, small fish, and squid",
+      "habitat": "Sandy, muddy, and gravelly seabeds on the continental shelf, often near rocky reefs",
+      "distribution": "Northeast Atlantic and Mediterranean Sea, from Norway and the British Isles south to Senegal",
+      "depthRange": "10-400 m",
+      "depthMax_m": 400,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Completely harmless to people; its worst weapon is skin rough enough to give you a light scrape if you rub it the wrong way.",
+      "sizeClass": "small",
+      "distinctiveFeature": "Freckled with tiny dark spots and wrapped in sandpaper-rough skin once used to polish wood.",
+      "description": "Meet one of the most common sharks in the seas around Europe: a slender, sandy-brown shark no longer than your arm, freckled all over with tiny dark spots like someone flicked a paintbrush at it. By day, small-spotted catsharks doze on the seabed, sometimes piled together in cozy heaps tucked into rocky nooks. When night falls they wake up and go hunting, snuffling across sand and mud for crabs, shrimp, worms, and little fish.\n\nThey don't give birth to live pups. Instead the female lays leathery egg cases called 'mermaid's purses,' each with long curly tendrils that she winds around seaweed like a twist-tie so the current can't sweep them away. Inside, a single baby shark grows for many months, and if you hold a case up to the light you can actually watch it wiggle.\n\nTheir skin is famously rough, covered in tiny tooth-like scales called denticles that feel just like sandpaper. Sailors once dried catshark skin and used it to smooth wood, and scientists love these sharks too: hardy and common, they are among the most-studied sharks on Earth.",
+      "funFacts": [
+        "Their sandpaper skin was once genuinely used like sandpaper, dried and sold to polish wood and smooth surfaces.",
+        "Their leathery 'mermaid's purse' egg cases can take 5 to 11 months to hatch, and each pup emerges as a fully formed miniature shark that hunts on its own with no parents around.",
+        "During the day they often rest in social groups, stacking on top of one another inside crevices.",
+        "They're also nicknamed the lesser-spotted dogfish, even though they aren't dogs and aren't true dogfish, a name that has confused people for centuries."
+      ],
+      "emoji": "🦈"
+    },
+    {
+      "id": "chain-catshark",
+      "commonName": "Chain catshark",
+      "scientificName": "Scyliorhinus retifer",
+      "order": "Carcharhiniformes",
+      "family": "Scyliorhinidae",
+      "maxLength_m": 0.6,
+      "typicalLength_m": 0.45,
+      "weight_kg": 0.5,
+      "lifespan_years": 12,
+      "diet": "Small fish, squid, marine worms, and crustaceans",
+      "habitat": "Rocky and rough bottoms on the deep outer continental shelf and upper slope",
+      "distribution": "Western Atlantic, from New England and Georges Bank south through the Gulf of Mexico to Nicaragua",
+      "depthRange": "36-750 m",
+      "depthMax_m": 750,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to humans and almost never encountered, since it lives far too deep to bother anyone.",
+      "sizeClass": "small",
+      "distinctiveFeature": "A deep-sea shark patterned like chain-link that secretly glows neon green.",
+      "description": "The chain catshark is a small, slinky shark decorated with a bold black pattern that looks exactly like the links of a chain draped across its golden body, which is how it got its name. It lives deep and dark, down on the rocky bottom of the western Atlantic where sunlight barely reaches, so most people have never seen one alive.\n\nHere's the jaw-dropping part: this shark glows. When scientists shone blue light on chain catsharks, they discovered the sharks light up in glowing green, a superpower called biofluorescence. We can't see it with our plain eyes, but the sharks have special eyes tuned to spot the glow, so they may light up like a secret signal to find and recognize each other in the deep. Males and females even glow in slightly different patterns.\n\nLike its catshark cousins, the chain catshark is an egg-layer, tucking leathery 'mermaid's purse' egg cases onto deep-sea corals and sea whips where the babies can develop in safety.",
+      "funFacts": [
+        "It's biofluorescent: it soaks up blue ocean light and re-glows as bright green, a hidden light show that only other chain catsharks can see.",
+        "Males and females have different glowing patterns, which scientists think may help them recognize each other in the darkness of the deep sea.",
+        "An adult is only about as long as a school ruler and a half, small enough to cradle in two hands, and it's totally harmless.",
+        "It anchors its egg cases to deep-sea corals and sea whips with curly tendrils, and the pups can take many months to hatch."
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "swellshark",
+      "commonName": "Swellshark",
+      "scientificName": "Cephaloscyllium ventriosum",
+      "order": "Carcharhiniformes",
+      "family": "Scyliorhinidae",
+      "maxLength_m": 1.1,
+      "typicalLength_m": 0.9,
+      "weight_kg": 4,
+      "lifespan_years": 25,
+      "diet": "Bony fish, crustaceans, and mollusks, hunted at night by ambush",
+      "habitat": "Rocky reefs, caves, and kelp forests, resting in crevices by day",
+      "distribution": "Eastern Pacific, from central California through Mexico and the Gulf of California, with a separate population off Chile",
+      "depthRange": "5-460 m",
+      "depthMax_m": 460,
+      "conservationCode": "LC",
+      "conservationStatus": "Least Concern",
+      "dangerLevel": 1,
+      "dangerNote": "Harmless to people; it may puff up or give a gentle nip if handled, but it has never seriously hurt anyone.",
+      "sizeClass": "small",
+      "distinctiveFeature": "Gulps water to balloon to nearly twice its size and wedge itself into rocky cracks.",
+      "description": "The swellshark has one of the coolest tricks in the whole shark world. When a predator like a seal tries to grab it, the swellshark gulps down mouthfuls of seawater and puffs up like a balloon, nearly doubling in size! Wedged into a rocky crack, the ballooned shark is almost impossible to yank out. If it gets caught out of the water, it can even swallow air to swell up instead.\n\nBy day these spotted, broad-headed sharks lounge in caves and kelp-forest crevices off California and Mexico, sometimes stacked in lazy piles. At night they come alive to hunt, sucking up fish and crustaceans, and they'll even slurp up fish that are fast asleep. Like the chain catshark, swellsharks glow green under blue light, so the kelp forest hides a genuine glow-in-the-dark shark.\n\nBaby swellsharks grow inside amber 'mermaid's purse' egg cases anchored to the seafloor, and after many months they wriggle out as tiny, fully independent sharks, already knowing how to swell up to protect themselves.",
+      "funFacts": [
+        "It can swallow water, or even air, to nearly double its size and lock itself into a rocky crevice so predators can't budge it, which is exactly how it got its name.",
+        "It's biofluorescent, glowing bright green under blue light in the dim kelp forest.",
+        "Newborn pups can already inflate to defend themselves the very moment they hatch.",
+        "It hunts by night and will happily eat fish while they're sleeping, then spends the day resting in caves, sometimes piled up with other swellsharks."
+      ],
+      "emoji": "🐡"
+    }
+  ],
+  "anatomy": {
+    "intro": "Sharks are some of the oldest, most amazing hunters on Earth. They've been swimming the oceans for more than 400 million years, which means shark ancestors were cruising around before dinosaurs walked and even before trees grew tall. But here's the wild part: a shark is built almost nothing like you. It has no bones, breathes through slits in its neck, wears skin made of tiny teeth, and can sense the invisible electric buzz of a heartbeat hiding under the sand. Let's take a shark apart, piece by piece, and see what makes this super-predator work.",
+    "parts": [
+      {
+        "name": "Cartilage Skeleton",
+        "description": "A shark has zero bones! Its whole skeleton is made of cartilage, the same bendy, rubbery stuff inside your nose and the tops of your ears. Cartilage is much lighter than bone, so the shark doesn't sink like a rock, and it's super flexible, letting the shark twist, bend, and turn on a dime while chasing dinner.",
+        "icon": "🦴"
+      },
+      {
+        "name": "Dermal Denticles (Skin)",
+        "description": "Shark skin isn't smooth like ours. It's covered in millions of tiny, tooth-shaped scales called dermal denticles, all pointing toward the tail. Pet a shark from head to tail and it feels silky, but rub it the wrong way and it's rough like sandpaper! These little 'skin teeth' help water slide past so the shark swims faster and quieter.",
+        "icon": "🦈"
+      },
+      {
+        "name": "Gills",
+        "description": "Sharks breathe underwater using gills, the row of slits (usually five) on each side of the head. As water flows in through the mouth and out the slits, the feathery gills grab oxygen from the water, like a straw sipping air out of the sea. Many sharks have to keep swimming to keep fresh water flowing over their gills, so they never truly stop.",
+        "icon": "💨"
+      },
+      {
+        "name": "Teeth (Rows & Replacement)",
+        "description": "A shark's mouth is like a tooth conveyor belt. Behind the front teeth sit rows and rows of backup teeth, ready to roll forward. When a tooth breaks or falls out, a fresh one rotates up to take its place, sometimes in just a day or two. Over a whole life, one shark can grow and lose tens of thousands of teeth!",
+        "icon": "🦷"
+      },
+      {
+        "name": "Liver & Buoyancy",
+        "description": "Most fish have a balloon-like swim bladder to stay afloat, but sharks don't. Instead they carry a giant, oily liver that can weigh as much as a quarter of the whole shark! Oil is lighter than water, so this huge, greasy organ works like a built-in life jacket, helping the shark hover in the water instead of sinking.",
+        "icon": "🫧"
+      },
+      {
+        "name": "Lateral Line",
+        "description": "Running down each side of the shark's body is a special sensing strip called the lateral line. It feels tiny movements, ripples, and vibrations in the water. That means a shark can 'feel' a wounded fish flapping nearby, even in pitch-black water where it can't see a thing. It's like having ears spread all along your body.",
+        "icon": "〰️"
+      },
+      {
+        "name": "Ampullae of Lorenzini",
+        "description": "Scattered around a shark's snout are hundreds of tiny jelly-filled pores called the ampullae of Lorenzini. They're an electricity detector! Every living animal gives off faint electric signals from its beating heart and twitching muscles. This superpower lets a shark find a fish hiding completely buried under the sand, just by feeling its electric buzz.",
+        "icon": "⚡"
+      },
+      {
+        "name": "Smell",
+        "description": "Sharks are champion smellers. Water flows into their nostrils (called nares), which are used only for smelling, not for breathing. Their brain has a big section just for sniffing, so they can pick up a faint scent trail from far away and swim right up it, following the smell like a trail of invisible breadcrumbs to their next meal.",
+        "icon": "👃"
+      },
+      {
+        "name": "Fins",
+        "description": "Fins are how a shark steers and powers through the sea. The tall dorsal fin on its back is like a keel that keeps it from rolling over, the powerful tail (the caudal fin) swishes side to side to thrust it forward, and the wing-like side fins (pectoral fins) let it steer, lift, and glide smoothly through the water.",
+        "icon": "🐟"
+      }
+    ]
+  },
+  "myths": {
+    "intro": "Sharks have one of the worst reputations in the animal kingdom — and almost none of it is deserved. Scary movies and dramatic headlines have turned a shy, ancient, and astonishingly diverse group of animals into cartoon villains. Here are the biggest myths about sharks, gently set straight.",
+    "myths": [
+      {
+        "myth": "Sharks hunt humans and see us as prey.",
+        "fact": "People aren't part of any shark's natural diet. The rare bites that do happen are usually a case of mistaken identity — from below, a surfer's silhouette can look like a seal — and the shark almost always lets go and swims off after a single investigative nip. It doesn't come back for a meal, because we were never on the menu."
+      },
+      {
+        "myth": "All sharks are enormous, toothy giants.",
+        "fact": "Most sharks are small and shy. More than half of the 500-plus known species grow to less than a metre long, and the tiniest — the dwarf lanternshark — could curl up in the palm of your hand and even glows softly in the deep."
+      },
+      {
+        "myth": "A shark has to keep swimming or it will die.",
+        "fact": "Only some sharks need to keep moving to breathe. Many species, like nurse sharks and carpet-like wobbegongs, can actively pump water over their gills while lying still on the seafloor — which means plenty of sharks get to rest and 'sleep' right on the bottom."
+      },
+      {
+        "myth": "Sharks can't get cancer, so their cartilage can cure it.",
+        "fact": "Sharks absolutely can and do get cancer, including tumours in their cartilage. This stubborn myth fuelled a market for shark-cartilage pills that never cured anyone — and did real harm to shark populations. There's no medicine hiding in a shark that's worth losing the shark for."
+      },
+      {
+        "myth": "Sharks have bony skeletons like other fish.",
+        "fact": "Sharks have no bones at all. Their entire skeleton is built from lightweight, flexible cartilage — the same springy material in your own ears and nose. It helps them stay buoyant and turn on a dime, and it's one reason these animals have thrived for over 400 million years."
+      },
+      {
+        "myth": "Shark attacks are a common danger at the beach.",
+        "fact": "They are astonishingly rare. In a typical year only a handful of people worldwide are bitten, and you're far more likely to be hurt by a falling coconut, a vending machine, or the car ride to the coast. Of all the world's shark species, only a very few have ever been involved in a bite on a person."
+      },
+      {
+        "myth": "Sharks are mindless eating machines.",
+        "fact": "Sharks are curious, capable animals with remarkable senses — including the ability to detect the faint electric fields of hidden prey. Studies show some sharks can solve problems, learn from experience, and even prefer the company of certain individuals. That's a long way from the movie-monster stereotype."
+      },
+      {
+        "myth": "The ocean would be safer without sharks.",
+        "fact": "It's the other way around. As top predators, sharks keep fish populations healthy and balanced, and their loss can unravel entire ecosystems — even the coral reefs and seagrass beds we love. The ocean needs sharks far, far more than sharks pose any threat to us."
+      }
+    ]
+  },
+  "conservation": {
+    "intro": "Sharks have patrolled the oceans for more than 400 million years — longer than trees have existed, and long before the dinosaurs. As top predators, they keep the whole ocean healthy. By hunting the sick, the slow, and the weak, they keep fish populations strong and balanced. They stop any one kind of animal from taking over, which protects coral reefs and seagrass meadows that countless other creatures call home. When sharks disappear, the balance tips: prey species boom, then crash, and entire ecosystems can unravel. In other words, a healthy ocean needs its sharks. The honest part is that many shark species are in real trouble today — but the hopeful part is that people all over the world are working to protect them, and their choices are already making a difference.",
+    "threats": [
+      {
+        "name": "Overfishing",
+        "description": "Around 100 million sharks are killed by fishing each year — far faster than they can reproduce. Sharks grow slowly and have only a few pups at a time, so when too many are caught, populations can't bounce back."
+      },
+      {
+        "name": "Shark Finning",
+        "description": "Some fishers catch sharks only for their fins, which are used in soup. Often the fin is cut off and the shark is thrown back into the sea, unable to swim or survive. This cruel practice is now banned in many countries, and those bans are helping."
+      },
+      {
+        "name": "Bycatch",
+        "description": "Bycatch means sharks getting caught by accident in nets and hooks meant for other fish like tuna. They often can't escape and don't survive. Better nets, special hooks, and 'escape' gear are being invented to let sharks swim free."
+      },
+      {
+        "name": "Habitat Loss",
+        "description": "Coastal areas like mangroves, reefs, and shallow bays are nurseries where baby sharks grow up safely. When these places are polluted, paved over, or damaged, young sharks lose the homes they need to survive their first years."
+      },
+      {
+        "name": "Climate Change",
+        "description": "As the ocean warms and its water grows more acidic, it changes where sharks can live, what they can eat, and even how their pups develop. Warmer seas push some sharks into new areas and shrink the healthy habitat they depend on."
+      }
+    ],
+    "statusLevels": [
+      {
+        "code": "LC",
+        "label": "Least Concern",
+        "description": "Doing okay for now. These sharks are still common and are not currently at risk of disappearing."
+      },
+      {
+        "code": "NT",
+        "label": "Near Threatened",
+        "description": "Not in danger yet, but scientists are keeping a close watch because things could get worse."
+      },
+      {
+        "code": "VU",
+        "label": "Vulnerable",
+        "description": "Facing a high risk of extinction in the wild. Their numbers are dropping and they need our help."
+      },
+      {
+        "code": "EN",
+        "label": "Endangered",
+        "description": "Facing a very high risk of extinction. Populations have fallen a lot and are in serious trouble."
+      },
+      {
+        "code": "CR",
+        "label": "Critically Endangered",
+        "description": "One step away from extinction in the wild. These sharks need urgent protection right now."
+      },
+      {
+        "code": "DD",
+        "label": "Data Deficient",
+        "description": "We simply don't know enough yet. Scientists haven't gathered enough information to say how these sharks are doing — which is why research matters so much."
+      }
+    ],
+    "howToHelp": [
+      "Learn about sharks and share what you know — the more people understand how amazing and important sharks are, the more they'll want to protect them. You could even give a shark talk at school!",
+      "Ask a grown-up to choose sustainable seafood. Look for labels like the blue MSC fish tick, which means the fish was caught in a way that's kinder to sharks and the ocean.",
+      "Skip products made from sharks, like shark-fin soup or things made with shark parts, and let others know why you're choosing not to.",
+      "Keep the ocean clean: pick up litter at the beach, use less single-use plastic, and join a beach cleanup with your family. Trash and plastic hurt sharks and their homes.",
+      "Support the scientists and groups who protect sharks — you could adopt a shark, donate a bit of allowance, or raise money for an ocean charity.",
+      "Speak up for the ocean by supporting marine protected areas — safe 'ocean parks' where sharks can live, hunt, and raise their pups without being fished."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Cephalofoil",
+      "definition": "The wide, hammer-shaped head of a hammerhead shark that helps it steer and sweep the seafloor for hidden prey."
+    },
+    {
+      "term": "Ampullae of Lorenzini",
+      "definition": "Tiny jelly-filled pores around a shark's snout that sense the faint electricity given off by other living animals."
+    },
+    {
+      "term": "Dermal denticle",
+      "definition": "One of the tooth-like scales covering a shark's skin that makes it feel like sandpaper and helps it swim faster and quieter."
+    },
+    {
+      "term": "Cartilage",
+      "definition": "The tough but bendy tissue (the same stuff in your ears and nose) that a shark's skeleton is made of instead of bone."
+    },
+    {
+      "term": "Viviparous",
+      "definition": "A way of having babies in which the pups grow inside the mother and are born live, nourished directly by her."
+    },
+    {
+      "term": "Oviparous",
+      "definition": "A way of having babies in which the mother lays eggs that hatch outside her body, often inside a protective case."
+    },
+    {
+      "term": "Ovoviviparous",
+      "definition": "A way of having babies in which eggs hatch inside the mother's body so the pups are born alive."
+    },
+    {
+      "term": "Apex predator",
+      "definition": "A top hunter at the very top of the food chain that has no natural predators of its own, like the great white shark."
+    },
+    {
+      "term": "Bycatch",
+      "definition": "Sea animals such as sharks that are caught by accident in fishing nets meant for other fish, which is a big danger to shark populations."
+    },
+    {
+      "term": "Cartilaginous",
+      "definition": "A word describing animals like sharks, rays, and skates whose skeletons are built from cartilage rather than bone."
+    },
+    {
+      "term": "Dorsal fin",
+      "definition": "The fin on a shark's back, often seen slicing through the surface, that keeps the shark upright and steady as it swims."
+    },
+    {
+      "term": "Caudal fin",
+      "definition": "The shark's tail fin, which sweeps side to side to push the animal powerfully through the water."
+    },
+    {
+      "term": "Gill slit",
+      "definition": "One of the openings on the side of a shark's head that lets water flow out after the gills have pulled oxygen from it so the shark can breathe."
+    },
+    {
+      "term": "Lateral line",
+      "definition": "A row of sensors running along a shark's sides that feels tiny movements and vibrations in the water, like an underwater sense of touch."
+    },
+    {
+      "term": "Countershading",
+      "definition": "A camouflage pattern of a dark back and pale belly that helps a shark blend in whether seen from above or below."
+    },
+    {
+      "term": "Spiracle",
+      "definition": "A small breathing hole behind the eye that lets some bottom-dwelling sharks pull in water while resting on the seafloor."
+    },
+    {
+      "term": "Plankton",
+      "definition": "Tiny drifting plants and animals that float in the ocean and feed giant filter-feeding sharks like the whale shark and basking shark."
+    },
+    {
+      "term": "IUCN Red List",
+      "definition": "A worldwide list that tracks which animals, including many shark species, are threatened or endangered and need protection."
+    }
+  ]
+};

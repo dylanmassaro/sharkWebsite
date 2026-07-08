@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+node_modules/
+scratchpad/
+.claude/launch.json
